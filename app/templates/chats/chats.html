@@ -1,0 +1,58 @@
+{% extends "base.html" %}
+{% block title %}Обращения{% endblock %}
+
+{% block head %}
+<style>
+.chat-list {list-style:none; padding:0; margin:0;}
+.chat-item {padding:12px 16px; border-bottom:1px solid #eee; background: #fff;
+            display:flex; flex-direction:column; cursor:pointer;}
+.chat-item.unseen {background: #fff1db;}
+.chat-title {font-weight:600;}
+.chat-text  {color:#444; margin-top:4px;}
+.chat-time  {color: #666; font-size:12px; margin-left:auto;}
+.chat-item a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.chat-item a:hover,
+.chat-item a:focus,
+.chat-item a:active {
+  color: inherit;
+  text-decoration: none;
+}
+</style>
+{% endblock %}
+
+{% block content %}
+<h1>Обращения</h1>
+
+<ul id="chat-list"
+    class="chat-list">
+  {% include "chats/_conversation_list.html" with context %}
+
+  {# и сразу – сентинел для page=1 #}
+  {% if previews|length == 20 %}
+  <li
+  class="sentinel-0"
+  hx-get="/chats/list?page=1"
+  hx-trigger="revealed"
+  hx-target="#chat-list"
+  hx-swap="beforeend"
+  hx-on::after-request="this.parentElement.removeChild(this)"
+  style="height:1px"
+></li>
+  {% endif %}
+</ul>
+
+<script>
+  const ws = new WebSocket(
+    (location.protocol === "https:" ? "wss://" : "ws://") +
+    location.host + "/ws/messages"
+  );
+  ws.onmessage = (e) => {
+    // TODO: reload -> replace
+    htmx.ajax('GET', '/chats/list?page=0', '#chat-list', {swap:'innerHTML'})
+  };
+</script>
+{% endblock %}

@@ -1,0 +1,22 @@
+[
+  {
+    "value": "HIGH",
+    "mean": "высокая"
+  },
+  {
+    "value": "LOW",
+    "mean": "низкая"
+  },
+  {
+    "value": "MID",
+    "mean": "средняя"
+  },
+  {
+    "value": "REMOVE",
+    "mean": "съёмная"
+  },
+  {
+    "value": "STD",
+    "mean": "стандартная"
+  }
+]

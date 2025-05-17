@@ -1,0 +1,12 @@
+{% if m.type.value == 'catalog' %}
+  {% include "chat/_message_offer.html" %}
+{% else %}
+<div class="msg{% if  m.direction.value in ('out', 'sys') %} right{% else %} left{% endif %}" data-id="{{ m.id }}">
+    {{ m.content or '' }}
+    {% include "chat/_attachments.html" %}
+    <span class="time">{{ m.created_at | localtime }}</span>
+    {% if m.status.value != 'in' %}
+    <span class="status {{ m.status.value }}">{{ m.status.value }}</span>
+    {% endif %}
+</div>
+{% endif %}

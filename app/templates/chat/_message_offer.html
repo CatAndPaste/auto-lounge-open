@@ -1,0 +1,16 @@
+<div class="msg right" data-id="{{ m.id }}">
+  <strong>Вы сделали предложение клиенту:</strong><br>
+  <ul style="margin-left: 15px;">
+  {% for it in m.catalog.items %}
+    <li>
+      {{ it.title }}
+      {% if it.brand %} | <em>{{ it.brand }}</em>{% endif %}
+      {% if it.price %} | {{ '%0.0f ₽'|format(it.price) }}{% endif %}
+      {% if it.stock %} | x {{ it.stock }}{% endif %}
+      {% if it.delivery %} | ({{ it.delivery }}){% endif %}
+    </li>
+  {% endfor %}
+  </ul>
+  <span class="time">{{ m.created_at | localtime }}</span>
+  <span class="status {{ m.status.value }}">{{ m.status.value }}</span>
+</div>

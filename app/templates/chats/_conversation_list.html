@@ -1,0 +1,39 @@
+{% for p in previews %}
+    <li class="chat-item {% if p.unseen %}unseen{% endif %}">
+        <a href="/chat/{{ p.user_id }}/{% if p.request_id %}{{ p.request_id }}{% else %}0{% endif %}">
+            <div style="display:flex; align-items:center;">
+        <span class="chat-title">
+          {{ p.user_name }}
+          {% if p.request_id %}
+            | Заявка #{{ p.request_id }}
+          {% else %}
+            | Без заявки
+          {% endif %}
+        </span>
+                <span class="chat-time">
+          {{ p.last_message_time | localtime }}
+        </span>
+            </div>
+            <span class="chat-text">
+        {%- if p.last_message_type in ("text", "notification") -%}
+          {{ (p.last_message_text or "-")|truncate(100, True) }}
+        {%- elif p.last_message_type == "media" -%}
+          приложены файлы
+        {%- elif p.last_message_type == "catalog" -%}
+          приложен каталог
+        {%- endif -%}
+      </span>
+        </a>
+    </li>
+{% endfor %}
+{% if previews|length == page_size %}
+<li
+        class="sentinel"
+        hx-get="/chats/list?page={{ page + 1 }}"
+        hx-trigger="revealed"
+        hx-target="#chat-list"
+        hx-swap="beforeend"
+        hx-on::after-request="this.parentElement.removeChild(this)"
+        style="height:1px"
+></li>
+{% endif %}

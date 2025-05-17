@@ -1,0 +1,70 @@
+<div class="sidebar-inner">
+    {% if req %}
+    <h3>Заявка {{ user.id }} — {{ req.num }} (№{{ req.id }})</h3>
+    <form
+            hx-put="/chat/request/{{ req.id }}/status"
+            hx-trigger="change"
+            hx-swap="none"
+            style="display:inline"
+    >
+        <label><b>Статус:</b>
+            <select name="status">
+                {%- for st in RequestStatus %}
+                {%- if st != RequestStatus.cancelled_by_client %}
+                <option value="{{ st.name }}"
+                        {% if st == req.status %}selected{% endif %}>
+                    {{ st.value }}
+                </option>
+                {%- endif %}
+                {%- endfor %}
+            </select>
+        </label>
+    </form>
+    <p><b>Состояние:</b> {% if req.is_part_new %}Новое{% else %}Б/У{% endif %}</p>
+    <p><b>Тел.:</b> {% if user.phone_number %}{{ user.phone_number }}{% else %}--{% endif %}</p>
+    <p><b>Создана:</b> {{ req.created_at | localtime }}</p>
+    <p><b>Обновлена:</b> {{ req.updated_at | localtime }}</p>
+
+    <hr>
+
+    <p style="white-space: pre-wrap">{{ req.description }}</p>
+
+    <hr>
+    <h4>Информация о ТС</h4>
+    {% if req.car %}
+    <p>
+        {{ req.car.brand or '' }} {{ req.car.model or '' }}
+        {% if req.car.year %} ({{ req.car.year }}){% endif %}
+    </p>
+    {% if req.car.vin %}<p><b>VIN:</b> {{ req.car.vin }}</p>{% endif %}
+    {% if req.car.plate_number %}<p><b>Госномер:</b> {{ req.car.plate_number }}</p>{% endif %}
+    {% if req.car.info %}<p><b>Отчёт:</b></p>
+    <pre><code>{{ req.car.info | fromjson | prettyjson | safe }}</code></pre>
+    {% endif %}
+    {% elif req.info %}
+    <p><b>Отчёт:</b></p>
+    <pre><code>{{ req.info | fromjson | prettyjson | safe }}</code></pre>
+    {% else %}
+    <p>—</p>
+    {% endif %}
+
+    {% if req.orders %}
+    <hr>
+    <h4>Связанные заказы</h4>
+    <ul style="padding-left:1.2rem">
+        {% for o in req.orders %}
+        <li>
+            №{{ o.id }} — {{ o.status.value }} | {{ '%0.0f₽'|format(o.total_price or 0) }}
+            <br>
+            <small>
+                {{ o.created_at | localtime }}
+                • позиций: {{ o.ordered_items|length }}
+            </small>
+        </li>
+        {% endfor %}
+    </ul>
+    {% endif %}
+    {% else %}
+    <h3>Без заявки</h3>
+    {% endif %}
+</div>

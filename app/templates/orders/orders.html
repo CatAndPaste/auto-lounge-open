@@ -1,0 +1,139 @@
+{% extends "base.html" %}
+{% block title %}Заказы{% endblock %}
+
+{% block head %}
+<style>
+    form {
+        all: revert;
+        font: inherit;
+    }
+
+    .order-list {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+        max-width: 100%
+    }
+
+    .order-card {
+        background: #fff;
+        border-radius: 12px;
+        padding: 14px 18px;
+        margin-bottom: 12px;
+        box-shadow: 0 1px 3px rgba(0, 0, 0, .04);
+        display: flex;
+        flex-direction: column;
+    }
+
+    .order-card {
+        background: #fff;
+        border-radius: 10px;
+        padding: 12px 16px;
+        margin-bottom: 8px;
+        box-shadow: 0 1px 3px rgba(0, 0, 0, .06);
+        font-size: 14px;
+    }
+
+    .order-card header {
+        display: flex;
+        gap: 8px;
+        align-items: center;
+        margin-bottom: 6px
+    }
+
+    .order-card .oid {
+        font-weight: 600
+    }
+
+    .order-card .price {
+        margin-left: auto
+    }
+
+    .order-card .status {
+        font-size: 12px;
+        color: #666
+    }
+
+    .order-card details {
+        margin: 6px 0
+    }
+
+    .order-card ul.items {
+        padding-left: 1.1rem;
+        margin: 4px 0
+    }
+
+    .order-card .chat-link {
+        margin-top: 4px
+    }
+
+    .order-card .chat-link a {
+        color: #0088cc;
+        text-decoration: none
+    }
+
+    .order-card .chat-link a:hover {
+        text-decoration: underline
+    }
+
+    .order-head {
+        display: flex;
+        justify-content: space-between;
+        gap: 8px;
+        flex-wrap: wrap
+    }
+
+    .order-id {
+        font-weight: 600
+    }
+
+    .order-price {
+        font-weight: 600
+    }
+
+    .order-body {
+        margin-top: 6px;
+        color: #555
+    }
+
+    .order-links {
+        margin-top: 8px;
+        font-size: 14px
+    }
+
+    .search-box {
+        margin: 0 0 16px 0;
+        display: flex;
+        justify-content: center
+    }
+
+    .search-box input {
+        width: 100%;
+        max-width: 480px;
+        padding: 8px 12px;
+        border-radius: 8px;
+        border: 1px solid #ccc;
+        font-size: 16px
+    }
+</style>
+{% endblock %}
+
+{% block content %}
+<h1>Заказы</h1>
+
+<!-- Поиск -->
+<div class="search-box">
+    <input type="search"
+           name="q"
+           placeholder="Поиск..."
+           value="{{ q }}"
+           hx-get="/orders/list"
+           hx-trigger="keyup changed delay:300ms"
+           hx-target="#order-list"
+           hx-swap="innerHTML"/>
+</div>
+
+<ul id="order-list" class="order-list">
+    {% include "orders/_order_list.html" with context %}
+</ul>
+{% endblock %}

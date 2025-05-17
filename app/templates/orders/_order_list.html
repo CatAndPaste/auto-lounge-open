@@ -1,0 +1,17 @@
+{% macro money(val) -%}
+    {{ "{:,.0f} ₽".format(val) }}
+{%- endmacro %}
+
+{% for o in orders %}
+  {% include "orders/_order_card.html" %}
+{% endfor %}
+
+{% if has_more %}
+<li class="sentinel"
+    hx-get="/orders/list?page={{ page + 1 }}&q={{ q|urlencode }}"
+    hx-trigger="revealed"
+    hx-target="#order-list"
+    hx-swap="beforeend"
+    hx-on::after-request="this.parentElement.removeChild(this)"
+    style="height:1px"></li>
+{% endif %}

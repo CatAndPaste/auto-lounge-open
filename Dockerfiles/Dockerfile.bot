@@ -1,0 +1,3 @@
+FROM zapchasti-base:latest
+COPY . ./bot
+CMD ["python", "-m", "bot.main"]

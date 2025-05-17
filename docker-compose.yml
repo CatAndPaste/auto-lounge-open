@@ -1,0 +1,98 @@
+services:
+  base:
+    build:
+      context: .
+      dockerfile: Dockerfiles/Dockerfile.base
+    image: zapchasti-base:latest
+
+  db:
+    image: postgres:16-alpine
+    env_file: .env
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    ports: ["5432:5432"]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER}"]
+      interval: 5s
+      retries: 5
+    networks:
+      - backend
+      - public
+
+  db_backup:
+    build:
+      context: ./backup
+      dockerfile: ../Dockerfiles/Dockerfile.backup
+    env_file: .env
+    restart: always
+    depends_on:
+      db:
+        condition: service_healthy
+    volumes:
+      - ./backups:/backups
+    networks: [ backend ]
+    entrypoint: >
+      sh -c "echo '0 */${BACKUP_INTERVAL} * * * /usr/local/bin/backup.sh' > /etc/crontabs/root && crond -f -l 8"
+
+  alembic:
+    build:
+      context: .
+      dockerfile: Dockerfiles/Dockerfile.alembic
+    command: >
+      sh -c "
+        alembic upgrade head
+      "
+    volumes:
+      - ./alembic/versions:/app/alembic/versions
+    working_dir: /app
+    env_file: .env
+    depends_on:
+      db:
+        condition: service_healthy
+      base:
+        condition: service_completed_successfully
+    networks: [backend]
+
+  bot:
+    build:
+      context: ./bot
+      dockerfile: ../Dockerfiles/Dockerfile.bot
+    env_file: .env
+    ports: ["8001:8001"]
+    restart: always
+    depends_on:
+      alembic:
+        condition: service_completed_successfully
+    volumes:
+      - ./logs/bot:/app/logs
+      - ./media:/app/media
+    networks:
+      - backend
+      - public
+
+  admin:
+    build:
+      context: ./app
+      dockerfile: ../Dockerfiles/Dockerfile.app
+    env_file: .env
+    ports: ["8002:8002"]
+    restart: always
+    depends_on:
+      alembic:
+        condition: service_completed_successfully
+    volumes:
+      - ./logs/admin:/app/logs
+      - ./media:/app/media
+    networks:
+      - backend
+      - public
+
+volumes:
+  pgdata:
+
+networks:
+  backend:
+    internal: true
+
+  public:
+    driver: bridge

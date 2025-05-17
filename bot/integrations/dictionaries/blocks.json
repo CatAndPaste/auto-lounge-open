@@ -1,0 +1,42 @@
+[
+  {
+    "number": 1,
+    "id": "basic",
+    "name": "Базовая информация"
+  },
+  {
+    "number": 2,
+    "id": "dates",
+    "name": "Даты"
+  },
+  {
+    "number": 3,
+    "id": "transmission",
+    "name": "Трансмиссия"
+  },
+  {
+    "number": 4,
+    "id": "engine",
+    "name": "Параметры силовой установки"
+  },
+  {
+    "number": 5,
+    "id": "restraint",
+    "name": "Система безопасности и тормозная система"
+  },
+  {
+    "number": 6,
+    "id": "assembly",
+    "name": "Рынок сбыта и сборка"
+  },
+  {
+    "number": 7,
+    "id": "mass",
+    "name": "Массогабаритные параметры"
+  },
+  {
+    "number": 60,
+    "id": "manufacturer",
+    "name": "Данные производителя"
+  }
+]

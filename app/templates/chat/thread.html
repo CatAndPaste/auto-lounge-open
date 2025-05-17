@@ -1,0 +1,200 @@
+{% extends "base.html" %}
+
+{% block head %}
+<link rel="stylesheet" href="/static/css/chat.css"/>
+<link rel="stylesheet"
+      href="https://unpkg.com/filepond@^4/dist/filepond.css">
+<script src="https://unpkg.com/filepond@^4/dist/filepond.js"></script>
+{% endblock %}
+
+{% block content %}
+<nav class="mobile-tabs">
+    <button data-tab="chat" class="active">Чат</button>
+    <button data-tab="info">Информация</button>
+</nav>
+<div class="thread-grid">
+    <div id="chatTab">
+        <h2>{{ user.full_name or user.telegram_id }} | {{ user.id }} {% if req %} - {{ req.num }}
+            (#{{ req.id }}){% else %} - Без заявки{% endif %}</h2>
+        <div id="chat-box" class="chat-box">
+            {% include "chat/_message_batch.html" with context %}
+        </div>
+
+        <div class="composer" style="">
+            <form id="send-form"
+                  class="composer" style="flex-direction:column">
+                <div class="composer">
+  <textarea id="msg" name="msg" rows="2"
+            placeholder="Напишите сообщение…"></textarea>
+
+                        <div class="btn-col">
+                            <button type="submit" id="send-btn" class="send-btn" title="Отправить">
+                                Отправить
+                            </button>
+                            <div class="btn-row">
+                            <button type="button" id="file-btn" class="icon-btn"
+                                    title="Прикрепить файл">
+                                <svg class="ico" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="paperclip" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" data-fa-i2svg=""><path fill="currentColor" d="M364.2 83.8c-24.4-24.4-64-24.4-88.4 0l-184 184c-42.1 42.1-42.1 110.3 0 152.4s110.3 42.1 152.4 0l152-152c10.9-10.9 28.7-10.9 39.6 0s10.9 28.7 0 39.6l-152 152c-64 64-167.6 64-231.6 0s-64-167.6 0-231.6l184-184c46.3-46.3 121.3-46.3 167.6 0s46.3 121.3 0 167.6l-176 176c-28.6 28.6-75 28.6-103.6 0s-28.6-75 0-103.6l144-144c10.9-10.9 28.7-10.9 39.6 0s10.9 28.7 0 39.6l-144 144c-6.7 6.7-6.7 17.7 0 24.4s17.7 6.7 24.4 0l176-176c24.4-24.4 24.4-64 0-88.4z"></path></svg>
+                            </button>
+
+                            <label class="icon-btn" title="Каталог (JSON)" style="padding: 8px;" {% if not req %}disabled{% endif %}>
+                                <svg class="ico" aria-hidden="true" focusable="false" data-prefix="fas" data-icon="list-radio" role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" data-fa-i2svg=""><path fill="currentColor" d="M64 160A64 64 0 1 0 64 32a64 64 0 1 0 0 128zM192 64c-17.7 0-32 14.3-32 32s14.3 32 32 32l288 0c17.7 0 32-14.3 32-32s-14.3-32-32-32L192 64zm0 160c-17.7 0-32 14.3-32 32s14.3 32 32 32l288 0c17.7 0 32-14.3 32-32s-14.3-32-32-32l-288 0zm0 160c-17.7 0-32 14.3-32 32s14.3 32 32 32l288 0c17.7 0 32-14.3 32-32s-14.3-32-32-32l-288 0zM40 416a24 24 0 1 1 48 0 24 24 0 1 1 -48 0zm88 0A64 64 0 1 0 0 416a64 64 0 1 0 128 0zM64 232a24 24 0 1 1 0 48 24 24 0 1 1 0-48zm0 88a64 64 0 1 0 0-128 64 64 0 1 0 0 128z"></path></svg>
+                                {% if req %}<input type="file" name="file" accept=".json,application/json"
+                                       hx-post="/chat/{{ user_id }}/{{ request_id or 0 }}/offer"
+                                       hx-trigger="change"
+                                       hx-encoding="multipart/form-data"
+                                       hx-swap="none" hidden>{% endif %}
+                            </label>
+                                </div>
+                        </div>
+                    </div>
+
+                    <div id="pond-wrap" hidden>
+                        <input id="file-input" class="filepond"
+                               type="file" name="files" multiple>
+                    </div>
+            </form>
+        </div>
+    </div>
+
+    <aside id="infoTab" class="sidebar">
+        {% include "chat/_sidebar.html" with context %}
+    </aside>
+
+</div>
+
+<script>
+    const tabs = document.querySelector('.mobile-tabs');
+    if (tabs) {
+        tabs.addEventListener('click', e => {
+            const btn = e.target.closest('button[data-tab]');
+            if (!btn) return;
+            tabs.querySelectorAll('button').forEach(b => b.classList.toggle('active', b === btn));
+            const show = btn.dataset.tab;
+            document.getElementById('chatTab').toggleAttribute('data-hide', show !== 'chat');
+            document.getElementById('infoTab').toggleAttribute('data-hide', show !== 'info');
+        });
+    }
+</script>
+<script>
+    const box = document.getElementById('chat-box');
+    const loader = document.getElementById('loader');
+
+    requestAnimationFrame(() => (box.scrollTop = box.scrollHeight));
+
+    let oldH = 0;
+
+    htmx.on('htmx:beforeSwap', e => {
+        if (e.detail.elt.id === 'loader') oldH = box.scrollHeight;
+    });
+
+    htmx.on('htmx:afterSettle', e => {
+        if (e.detail.elt.id === 'loader') {
+            box.scrollTop += box.scrollHeight - oldH;
+            requestAnimationFrame(() => {
+                e.detail.elt.removeAttribute('hx-disabled');
+            });
+        }
+    });
+</script>
+<script>
+const chatBox   = document.getElementById('chat-box');
+const pondWrap  = document.getElementById('pond-wrap');
+const fileBtn   = document.getElementById('file-btn');
+const sendForm  = document.getElementById('send-form');
+const textarea  = document.getElementById('msg');
+const sendBtn   = document.getElementById('send-btn');
+
+const current   = {db_id: {{ user.id }}, request_id: {{ request_id or 0 }}};
+const proto     = location.protocol === 'https:' ? 'wss://' : 'ws://';
+const ws        = new WebSocket(`${proto}${location.host}/ws/chat/${current.db_id}/${current.request_id}`);
+
+ws.onmessage = ({data})=>{
+    const p = JSON.parse(data);
+    if (p.id && !p.status)     fetchOne(p.id);
+    if (p.status)              applyStatus(p.id, p.status);
+};
+
+const map = {pending:'pending', success:'ok', api_error:'error', internal_error:'ierror'};
+function applyStatus(id, st){
+    const el = document.querySelector(`.msg[data-id="${id}"] .status`);
+    if(!el) return;
+    const s = map[st] ?? st;
+    el.textContent = s;  el.className = `status ${s}`;
+}
+
+const pond = FilePond.create(
+    document.querySelector('#file-input'),
+    {storeAsFile:true, credits:false, labelIdle:'Перетащите или выберите файлы'}
+);
+
+fileBtn.addEventListener('click', ()=>{
+    const vis = pondWrap.hidden;
+    pondWrap.hidden = !vis;
+    if (vis) {
+        pond.browse();
+    }
+    else {
+        pond.removeFiles();
+    }
+});
+
+function validate(){
+    const txt = textarea.value.trim().length;
+    const fls = pond.getFiles().length;
+    sendBtn.disabled = !(txt || fls);
+}
+textarea.addEventListener('input', validate);
+pond.on('updatefiles', validate);
+
+function isBottom() {
+    return chatBox.scrollHeight - chatBox.scrollTop - chatBox.clientHeight < 10;
+}
+let autoScroll = isBottom();
+chatBox.addEventListener('scroll', () => { autoScroll = isBottom(); });
+
+function fetchOne(id){
+    htmx.ajax('GET', `/chat/message/${id}`, {
+        target:'#chat-box', swap:'beforeend'
+    }).then(() => {
+        if (autoScroll) chatBox.scrollTop = chatBox.scrollHeight;
+    });
+}
+
+sendForm.addEventListener('submit', async (ev) => {
+    ev.preventDefault();
+    if (sendBtn.disabled) return;
+
+    const fd = new FormData();
+    fd.append('msg', textarea.value.trim());
+
+    pond.getFiles().forEach(fp => {
+        fd.append('files', fp.file, fp.file.name);
+    });
+
+    try {
+        const r = await fetch(`/chat/{{ user_id }}/{{ request_id or 0 }}/send`,
+                              {method:'POST', body:fd});
+        if (!r.ok) {
+            alert('Ошибка отправки: ' + r.status); return;
+        }
+        clearForm();
+    } catch (err){
+        console.error(err);
+        alert('Бот недоступен');
+    }
+});
+
+window.clearForm = function (){
+    console.log("clearing up...");
+    textarea.value = '';
+    pond.removeFiles();
+    pondWrap.hidden = true;
+    validate();
+    textarea.focus();
+    if (autoScroll) chatBox.scrollTop = chatBox.scrollHeight;
+};
+
+validate();
+</script>
+{% endblock %}

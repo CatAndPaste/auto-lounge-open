@@ -1,0 +1,68 @@
+[
+  {
+    "id": "brandId",
+    "mean": "Идентификатор марки",
+    "block": "manufacturer",
+    "position": 1
+  },
+  {
+    "id": "brand",
+    "mean": "Марка",
+    "block": "manufacturer",
+    "position": 2
+  },
+  {
+    "id": "isSpecial",
+    "mean": "Признак спецтехники или мелкосерийной сборки",
+    "block": "manufacturer",
+    "position": 3
+  },
+  {
+    "id": "manufacturerName",
+    "mean": "Производитель",
+    "block": "manufacturer",
+    "position": 4
+  },
+  {
+    "id": "countryOfOrigin",
+    "mean": "Страна происхождения",
+    "block": "manufacturer",
+    "position": 5
+  },
+  {
+    "id": "address",
+    "mean": "Адрес производителя",
+    "block": "manufacturer",
+    "position": 6
+  },
+  {
+    "id": "phone",
+    "mean": "Телефон производителя",
+    "block": "manufacturer",
+    "position": 7
+  },
+  {
+    "id": "web",
+    "mean": "Вебсайт производителя",
+    "block": "manufacturer",
+    "position": 8
+  },
+  {
+    "id": "registerDate",
+    "mean": "Дата регистрации WMI",
+    "block": "manufacturer",
+    "position": 9
+  },
+  {
+    "id": "regionCode",
+    "mean": "Код региона",
+    "block": "manufacturer",
+    "position": 10
+  },
+  {
+    "id": "manufExtras",
+    "mean": "Доп. информация о производителе",
+    "block": "manufacturer",
+    "position": 11
+  }
+]

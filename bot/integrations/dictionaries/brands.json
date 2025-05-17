@@ -1,0 +1,3890 @@
+[
+  {
+    "brand": "ABI",
+    "id": "X000001"
+  },
+  {
+    "brand": "ACCU-TRAIL",
+    "id": "X000002"
+  },
+  {
+    "brand": "ACKERMAN",
+    "id": "X000003"
+  },
+  {
+    "brand": "ACURA",
+    "id": "X000004"
+  },
+  {
+    "brand": "ADLY",
+    "id": "X000005"
+  },
+  {
+    "brand": "ADOMOLI",
+    "id": "X000006"
+  },
+  {
+    "brand": "ADRIA",
+    "id": "X001110"
+  },
+  {
+    "brand": "AEOLUS",
+    "id": "X027338"
+  },
+  {
+    "brand": "AEON",
+    "id": "X000007"
+  },
+  {
+    "brand": "AG",
+    "id": "X000578"
+  },
+  {
+    "brand": "AICHI",
+    "id": "X027226"
+  },
+  {
+    "brand": "AIRSTREAM",
+    "id": "X000008"
+  },
+  {
+    "brand": "AITO",
+    "id": "X027183"
+  },
+  {
+    "brand": "AIXAM",
+    "id": "X001307"
+  },
+  {
+    "brand": "AKTIS",
+    "id": "X027350"
+  },
+  {
+    "brand": "ALFA ROMEO",
+    "id": "X000009"
+  },
+  {
+    "brand": "ALLOY",
+    "id": "X000010"
+  },
+  {
+    "brand": "ALMANAKH",
+    "id": "X000011"
+  },
+  {
+    "brand": "ALPHA RX",
+    "id": "X027172"
+  },
+  {
+    "brand": "ALPINA",
+    "id": "X000012"
+  },
+  {
+    "brand": "ALSA",
+    "id": "X026979"
+  },
+  {
+    "brand": "ALTINORDU",
+    "id": "X000013"
+  },
+  {
+    "brand": "ALTKAM",
+    "id": "X000014"
+  },
+  {
+    "brand": "AMC",
+    "id": "X000015"
+  },
+  {
+    "brand": "AMERICAN LAFRANCE",
+    "id": "X000017"
+  },
+  {
+    "brand": "AMKAR",
+    "id": "X026905"
+  },
+  {
+    "brand": "AMS",
+    "id": "X027179"
+  },
+  {
+    "brand": "AMUR",
+    "id": "X000018"
+  },
+  {
+    "brand": "AMZ-KUTNO",
+    "id": "X001838"
+  },
+  {
+    "brand": "ANKAI",
+    "id": "X001921"
+  },
+  {
+    "brand": "AODES",
+    "id": "X027253"
+  },
+  {
+    "brand": "APAL",
+    "id": "X021318"
+  },
+  {
+    "brand": "APOLLO",
+    "id": "X027231"
+  },
+  {
+    "brand": "APRILIA",
+    "id": "X000019"
+  },
+  {
+    "brand": "ARCFOX",
+    "id": "X027377"
+  },
+  {
+    "brand": "ARCTIC TRUCKS",
+    "id": "X000339"
+  },
+  {
+    "brand": "ARDERIA",
+    "id": "X024923"
+  },
+  {
+    "brand": "ARDOR",
+    "id": "X000020"
+  },
+  {
+    "brand": "AREWA ALTENBURG",
+    "id": "X000021"
+  },
+  {
+    "brand": "ARGO",
+    "id": "X000022"
+  },
+  {
+    "brand": "ARO",
+    "id": "X000023"
+  },
+  {
+    "brand": "ASHOK LEYLAND",
+    "id": "X000024"
+  },
+  {
+    "brand": "ASIA",
+    "id": "X000025"
+  },
+  {
+    "brand": "ASQUITH",
+    "id": "X000026"
+  },
+  {
+    "brand": "AST",
+    "id": "X000027"
+  },
+  {
+    "brand": "ASTON MARTIN",
+    "id": "X000028"
+  },
+  {
+    "brand": "ASTRA",
+    "id": "X000029"
+  },
+  {
+    "brand": "ATAKI",
+    "id": "X027371"
+  },
+  {
+    "brand": "ATLAS COPCO",
+    "id": "X000030"
+  },
+  {
+    "brand": "AUDI",
+    "id": "X000031"
+  },
+  {
+    "brand": "AURUS",
+    "id": "X027155"
+  },
+  {
+    "brand": "AUTO M",
+    "id": "X026959"
+  },
+  {
+    "brand": "AUTOMAX",
+    "id": "X000032"
+  },
+  {
+    "brand": "AUTOSAN",
+    "id": "X000033"
+  },
+  {
+    "brand": "AVANTI",
+    "id": "X000034"
+  },
+  {
+    "brand": "AVANTIS",
+    "id": "X027235"
+  },
+  {
+    "brand": "AVATR",
+    "id": "X027346"
+  },
+  {
+    "brand": "AVIA",
+    "id": "X002602"
+  },
+  {
+    "brand": "AVTOMONTAZA",
+    "id": "X000035"
+  },
+  {
+    "brand": "AVTOS",
+    "id": "X027299"
+  },
+  {
+    "brand": "AWD",
+    "id": "X000036"
+  },
+  {
+    "brand": "AYATS",
+    "id": "X000037"
+  },
+  {
+    "brand": "AZERISAN",
+    "id": "X000038"
+  },
+  {
+    "brand": "BAGEM",
+    "id": "X000040"
+  },
+  {
+    "brand": "BAIC",
+    "id": "X027240"
+  },
+  {
+    "brand": "BAJAJ",
+    "id": "X000041"
+  },
+  {
+    "brand": "BAKM",
+    "id": "X000042"
+  },
+  {
+    "brand": "BALTIJAS DŽIPS",
+    "id": "X027149"
+  },
+  {
+    "brand": "BAOJUN",
+    "id": "X027378"
+  },
+  {
+    "brand": "BAOTIAN",
+    "id": "X027320"
+  },
+  {
+    "brand": "BARKAS",
+    "id": "X000043"
+  },
+  {
+    "brand": "BARTHAU",
+    "id": "X000044"
+  },
+  {
+    "brand": "BASHAN",
+    "id": "X000045"
+  },
+  {
+    "brand": "BAW",
+    "id": "X000046"
+  },
+  {
+    "brand": "BAZ",
+    "id": "X000047"
+  },
+  {
+    "brand": "BAZ",
+    "id": "X000342"
+  },
+  {
+    "brand": "BEDFORD",
+    "id": "X000048"
+  },
+  {
+    "brand": "BEIBEN",
+    "id": "X027351"
+  },
+  {
+    "brand": "BEIFANG BENCHI",
+    "id": "X000049"
+  },
+  {
+    "brand": "BEIJING",
+    "id": "X000050"
+  },
+  {
+    "brand": "BELAVA",
+    "id": "X027166"
+  },
+  {
+    "brand": "BELAZ",
+    "id": "X000051"
+  },
+  {
+    "brand": "BENDA",
+    "id": "X026736"
+  },
+  {
+    "brand": "BENNINGHOVEN",
+    "id": "X027325"
+  },
+  {
+    "brand": "BENTLEY",
+    "id": "X000052"
+  },
+  {
+    "brand": "BERDEX",
+    "id": "X003269"
+  },
+  {
+    "brand": "BERGER",
+    "id": "X000053"
+  },
+  {
+    "brand": "BERING",
+    "id": "X003277"
+  },
+  {
+    "brand": "BERKHOF",
+    "id": "X000054"
+  },
+  {
+    "brand": "BERTONE",
+    "id": "X000055"
+  },
+  {
+    "brand": "BESSER",
+    "id": "X000056"
+  },
+  {
+    "brand": "BETSEMA",
+    "id": "X000057"
+  },
+  {
+    "brand": "BEULAS",
+    "id": "X000058"
+  },
+  {
+    "brand": "BEURSTNER",
+    "id": "X000083"
+  },
+  {
+    "brand": "BLAVAL",
+    "id": "X027359"
+  },
+  {
+    "brand": "BLOMENRÖHR",
+    "id": "X003609"
+  },
+  {
+    "brand": "BLUE BIRD",
+    "id": "X000059"
+  },
+  {
+    "brand": "BLUE DIAMOND",
+    "id": "X000060"
+  },
+  {
+    "brand": "BLUMHARDT",
+    "id": "X000061"
+  },
+  {
+    "brand": "BMC",
+    "id": "X000062"
+  },
+  {
+    "brand": "BMW",
+    "id": "X000063"
+  },
+  {
+    "brand": "BOALLOY",
+    "id": "X000064"
+  },
+  {
+    "brand": "BÖCKMANN",
+    "id": "X000065"
+  },
+  {
+    "brand": "BÖCKMANN",
+    "id": "X002003"
+  },
+  {
+    "brand": "BODEX",
+    "id": "X003724"
+  },
+  {
+    "brand": "BOGDAN",
+    "id": "X000066"
+  },
+  {
+    "brand": "BOMBARDIER",
+    "id": "X000067"
+  },
+  {
+    "brand": "BONUM",
+    "id": "X027036"
+  },
+  {
+    "brand": "BORO",
+    "id": "X003797"
+  },
+  {
+    "brand": "BOSCHUNG",
+    "id": "X000069"
+  },
+  {
+    "brand": "BOSS HOSS",
+    "id": "X000070"
+  },
+  {
+    "brand": "BOVA",
+    "id": "X000071"
+  },
+  {
+    "brand": "BRABUS",
+    "id": "X000072"
+  },
+  {
+    "brand": "BREDABUS",
+    "id": "X000073"
+  },
+  {
+    "brand": "BRILLIANCE",
+    "id": "X000074"
+  },
+  {
+    "brand": "BRODD",
+    "id": "X027343"
+  },
+  {
+    "brand": "BROSHUIS",
+    "id": "X000076"
+  },
+  {
+    "brand": "BROWN BOVERI",
+    "id": "X000077"
+  },
+  {
+    "brand": "BUCHER SCHÖRLING",
+    "id": "X004077"
+  },
+  {
+    "brand": "BUGATTI",
+    "id": "X000080"
+  },
+  {
+    "brand": "BUICK",
+    "id": "X000081"
+  },
+  {
+    "brand": "BURG",
+    "id": "X000082"
+  },
+  {
+    "brand": "BÜRSTNER",
+    "id": "X004169"
+  },
+  {
+    "brand": "BUSAF",
+    "id": "X000084"
+  },
+  {
+    "brand": "BUSSCAR",
+    "id": "X000085"
+  },
+  {
+    "brand": "BYD",
+    "id": "X000086"
+  },
+  {
+    "brand": "CAB",
+    "id": "X024910"
+  },
+  {
+    "brand": "CACCIAMALI",
+    "id": "X000087"
+  },
+  {
+    "brand": "CADILLAC",
+    "id": "X000088"
+  },
+  {
+    "brand": "CAM",
+    "id": "X000089"
+  },
+  {
+    "brand": "CAMC",
+    "id": "X000090"
+  },
+  {
+    "brand": "CAMETAL",
+    "id": "X000091"
+  },
+  {
+    "brand": "CAMPER URAL",
+    "id": "X027335"
+  },
+  {
+    "brand": "CARDI",
+    "id": "X000092"
+  },
+  {
+    "brand": "CARNEHL",
+    "id": "X010883"
+  },
+  {
+    "brand": "CARPENTER",
+    "id": "X000093"
+  },
+  {
+    "brand": "CASE",
+    "id": "X027248"
+  },
+  {
+    "brand": "CATERHAM",
+    "id": "X000094"
+  },
+  {
+    "brand": "CATERPILLAR",
+    "id": "X000095"
+  },
+  {
+    "brand": "CBM",
+    "id": "X000096"
+  },
+  {
+    "brand": "CENTURION",
+    "id": "X000097"
+  },
+  {
+    "brand": "CHALLEGER",
+    "id": "X027319"
+  },
+  {
+    "brand": "CHAMP",
+    "id": "X005399"
+  },
+  {
+    "brand": "CHANA",
+    "id": "X000098"
+  },
+  {
+    "brand": "CHANCE MORGAN",
+    "id": "X000099"
+  },
+  {
+    "brand": "CHANGAN",
+    "id": "X000100"
+  },
+  {
+    "brand": "CHANGHE",
+    "id": "X000101"
+  },
+  {
+    "brand": "CHELYABINETS",
+    "id": "X000102"
+  },
+  {
+    "brand": "CHEREAU",
+    "id": "X000103"
+  },
+  {
+    "brand": "CHERY",
+    "id": "X000104"
+  },
+  {
+    "brand": "CHEVROLET",
+    "id": "X000105"
+  },
+  {
+    "brand": "CHILE",
+    "id": "X000106"
+  },
+  {
+    "brand": "CHMZAP",
+    "id": "X000107"
+  },
+  {
+    "brand": "CHOICE",
+    "id": "X000108"
+  },
+  {
+    "brand": "CHRYSLER",
+    "id": "X000109"
+  },
+  {
+    "brand": "CIIMO (SIMING)",
+    "id": "X027382"
+  },
+  {
+    "brand": "CIMC",
+    "id": "X000110"
+  },
+  {
+    "brand": "CITROEN",
+    "id": "X000111"
+  },
+  {
+    "brand": "CITROЁN",
+    "id": "X000111"
+  },
+  {
+    "brand": "CIVIBUS",
+    "id": "X000112"
+  },
+  {
+    "brand": "CMC",
+    "id": "X005378"
+  },
+  {
+    "brand": "COACHMAN",
+    "id": "X005720"
+  },
+  {
+    "brand": "COLEMAN",
+    "id": "X000113"
+  },
+  {
+    "brand": "COMET",
+    "id": "X000114"
+  },
+  {
+    "brand": "CRANE CARRIER",
+    "id": "X000115"
+  },
+  {
+    "brand": "CROWN",
+    "id": "X000116"
+  },
+  {
+    "brand": "CRYO",
+    "id": "X021716"
+  },
+  {
+    "brand": "CRYOCAN",
+    "id": "X000117"
+  },
+  {
+    "brand": "CSEPEL",
+    "id": "X000118"
+  },
+  {
+    "brand": "CVE",
+    "id": "X000119"
+  },
+  {
+    "brand": "D'LONG",
+    "id": "X000139"
+  },
+  {
+    "brand": "DAB",
+    "id": "X000120"
+  },
+  {
+    "brand": "DACIA",
+    "id": "X000121"
+  },
+  {
+    "brand": "DADI",
+    "id": "X000122"
+  },
+  {
+    "brand": "DAEWOO",
+    "id": "X000123"
+  },
+  {
+    "brand": "DAF",
+    "id": "X000124"
+  },
+  {
+    "brand": "DAIHATSU",
+    "id": "X000125"
+  },
+  {
+    "brand": "DALIAN",
+    "id": "X000126"
+  },
+  {
+    "brand": "DALL'ARA",
+    "id": "X000127"
+  },
+  {
+    "brand": "DATSUN",
+    "id": "X000338"
+  },
+  {
+    "brand": "DE SIMON",
+    "id": "X006939"
+  },
+  {
+    "brand": "DELOREAN",
+    "id": "X000128"
+  },
+  {
+    "brand": "DEMAG",
+    "id": "X000129"
+  },
+  {
+    "brand": "DEN OUDSTEN",
+    "id": "X000130"
+  },
+  {
+    "brand": "DENNIS",
+    "id": "X000131"
+  },
+  {
+    "brand": "DENZA",
+    "id": "X027383"
+  },
+  {
+    "brand": "DERBI",
+    "id": "X000132"
+  },
+  {
+    "brand": "DERWAYS",
+    "id": "X000133"
+  },
+  {
+    "brand": "DESERT RAVEN",
+    "id": "X027310"
+  },
+  {
+    "brand": "DETHLEFFS",
+    "id": "X000134"
+  },
+  {
+    "brand": "DEUTZ-FAHR",
+    "id": "X027280"
+  },
+  {
+    "brand": "DINA",
+    "id": "X000135"
+  },
+  {
+    "brand": "DINO LIFT",
+    "id": "X000136"
+  },
+  {
+    "brand": "DISA",
+    "id": "X000137"
+  },
+  {
+    "brand": "DITCH WITCH",
+    "id": "X000138"
+  },
+  {
+    "brand": "DNEPR",
+    "id": "X000140"
+  },
+  {
+    "brand": "DODGE",
+    "id": "X000141"
+  },
+  {
+    "brand": "DOLL",
+    "id": "X000142"
+  },
+  {
+    "brand": "DOLPHIN",
+    "id": "X000143"
+  },
+  {
+    "brand": "DONEX",
+    "id": "X000589"
+  },
+  {
+    "brand": "DONG FENG",
+    "id": "X000144"
+  },
+  {
+    "brand": "DONINVEST",
+    "id": "X000145"
+  },
+  {
+    "brand": "DOOHAN",
+    "id": "X027217"
+  },
+  {
+    "brand": "DOOSAN-DAEWOO",
+    "id": "X000146"
+  },
+  {
+    "brand": "DORS VAN",
+    "id": "X000147"
+  },
+  {
+    "brand": "DROGMÖLLER",
+    "id": "X000148"
+  },
+  {
+    "brand": "DROMECH",
+    "id": "X000149"
+  },
+  {
+    "brand": "DS",
+    "id": "X027205"
+  },
+  {
+    "brand": "DSP",
+    "id": "X000150"
+  },
+  {
+    "brand": "DUCATI",
+    "id": "X000151"
+  },
+  {
+    "brand": "DUVEDEC",
+    "id": "X000152"
+  },
+  {
+    "brand": "EAGLE",
+    "id": "X000153"
+  },
+  {
+    "brand": "EBUS",
+    "id": "X000154"
+  },
+  {
+    "brand": "ECAR",
+    "id": "X000155"
+  },
+  {
+    "brand": "ECOAIR",
+    "id": "X000156"
+  },
+  {
+    "brand": "EL DORADO",
+    "id": "X000157"
+  },
+  {
+    "brand": "ELBA",
+    "id": "X000159"
+  },
+  {
+    "brand": "ELDORADO",
+    "id": "X017118"
+  },
+  {
+    "brand": "EME",
+    "id": "X027322"
+  },
+  {
+    "brand": "ENCAVA",
+    "id": "X000160"
+  },
+  {
+    "brand": "ENSIGNBUS",
+    "id": "X000161"
+  },
+  {
+    "brand": "EOS",
+    "id": "X000162"
+  },
+  {
+    "brand": "ERF",
+    "id": "X000163"
+  },
+  {
+    "brand": "ERMZ",
+    "id": "X027025"
+  },
+  {
+    "brand": "ESCORTS",
+    "id": "X027367"
+  },
+  {
+    "brand": "EUROBUS",
+    "id": "X000164"
+  },
+  {
+    "brand": "EVANTE",
+    "id": "X000165"
+  },
+  {
+    "brand": "EVER",
+    "id": "X000166"
+  },
+  {
+    "brand": "EVOLUTE",
+    "id": "X027225"
+  },
+  {
+    "brand": "EVRAKOM-AUTO",
+    "id": "X000167"
+  },
+  {
+    "brand": "EWERS",
+    "id": "X000079"
+  },
+  {
+    "brand": "EXEED",
+    "id": "X027167"
+  },
+  {
+    "brand": "EXPRESSO",
+    "id": "X000168"
+  },
+  {
+    "brand": "FAP",
+    "id": "X000169"
+  },
+  {
+    "brand": "FASANO",
+    "id": "X000170"
+  },
+  {
+    "brand": "FAW",
+    "id": "X000171"
+  },
+  {
+    "brand": "FAYMONVILLE",
+    "id": "X000172"
+  },
+  {
+    "brand": "FELDBINDER",
+    "id": "X000173"
+  },
+  {
+    "brand": "FENDT",
+    "id": "X000174"
+  },
+  {
+    "brand": "FENGON",
+    "id": "X027364"
+  },
+  {
+    "brand": "FERRARI",
+    "id": "X000175"
+  },
+  {
+    "brand": "FIAT",
+    "id": "X000176"
+  },
+  {
+    "brand": "FILOBUS",
+    "id": "X000177"
+  },
+  {
+    "brand": "FISKER",
+    "id": "X027144"
+  },
+  {
+    "brand": "FLAMINGO",
+    "id": "X000178"
+  },
+  {
+    "brand": "FLEETWOOD",
+    "id": "X000179"
+  },
+  {
+    "brand": "FLIEGL",
+    "id": "X000180"
+  },
+  {
+    "brand": "FLXIBLE",
+    "id": "X000181"
+  },
+  {
+    "brand": "FORD",
+    "id": "X000182"
+  },
+  {
+    "brand": "FORSAGE",
+    "id": "X027247"
+  },
+  {
+    "brand": "FOTON",
+    "id": "X000183"
+  },
+  {
+    "brand": "FOUR STAR",
+    "id": "X000184"
+  },
+  {
+    "brand": "FOUR WINNS",
+    "id": "X000185"
+  },
+  {
+    "brand": "FOXBUS",
+    "id": "X027353"
+  },
+  {
+    "brand": "FREIGHT ROVER",
+    "id": "X000186"
+  },
+  {
+    "brand": "FREIGHTLINER",
+    "id": "X000187"
+  },
+  {
+    "brand": "FRUEHAUF",
+    "id": "X000188"
+  },
+  {
+    "brand": "FUEGO",
+    "id": "X027254"
+  },
+  {
+    "brand": "FUQI",
+    "id": "X000189"
+  },
+  {
+    "brand": "FURUKAWA",
+    "id": "X000190"
+  },
+  {
+    "brand": "FUTIAN",
+    "id": "X000191"
+  },
+  {
+    "brand": "FUTONG",
+    "id": "X000192"
+  },
+  {
+    "brand": "GAC",
+    "id": "X027163"
+  },
+  {
+    "brand": "GAS",
+    "id": "X027051"
+  },
+  {
+    "brand": "GAS GAS",
+    "id": "X000194"
+  },
+  {
+    "brand": "GAZ-SAZ",
+    "id": "X000197"
+  },
+  {
+    "brand": "GAZPROM-CRANE",
+    "id": "X000196"
+  },
+  {
+    "brand": "GEELY",
+    "id": "X000198"
+  },
+  {
+    "brand": "GEHL",
+    "id": "X027318"
+  },
+  {
+    "brand": "GEM",
+    "id": "X000199"
+  },
+  {
+    "brand": "GENERAL COACH",
+    "id": "X000200"
+  },
+  {
+    "brand": "GENESIS",
+    "id": "X027016"
+  },
+  {
+    "brand": "GEO",
+    "id": "X000201"
+  },
+  {
+    "brand": "GEON",
+    "id": "X027233"
+  },
+  {
+    "brand": "GEPEBUS",
+    "id": "X000202"
+  },
+  {
+    "brand": "GILERA",
+    "id": "X000203"
+  },
+  {
+    "brand": "GILETTA",
+    "id": "X000078"
+  },
+  {
+    "brand": "GILLIG",
+    "id": "X000204"
+  },
+  {
+    "brand": "GLASTRON",
+    "id": "X000205"
+  },
+  {
+    "brand": "GMC",
+    "id": "X000206"
+  },
+  {
+    "brand": "GOLAZ",
+    "id": "X000207"
+  },
+  {
+    "brand": "GOLDEN DRAGON",
+    "id": "X000208"
+  },
+  {
+    "brand": "GOLDHOFER",
+    "id": "X000209"
+  },
+  {
+    "brand": "GONOW",
+    "id": "X000210"
+  },
+  {
+    "brand": "GOODYEAR",
+    "id": "X027218"
+  },
+  {
+    "brand": "GOOGLE",
+    "id": "X027015"
+  },
+  {
+    "brand": "GOSHEN COACH",
+    "id": "X000211"
+  },
+  {
+    "brand": "GOSHEN COACH",
+    "id": "X010069"
+  },
+  {
+    "brand": "GOUPIL",
+    "id": "X027355"
+  },
+  {
+    "brand": "GRAY & ADAMS",
+    "id": "X000212"
+  },
+  {
+    "brand": "GREAT DANE",
+    "id": "X000213"
+  },
+  {
+    "brand": "GREAT WALL",
+    "id": "X000214"
+  },
+  {
+    "brand": "GROVE",
+    "id": "X000215"
+  },
+  {
+    "brand": "GRÜNWALD",
+    "id": "X027040"
+  },
+  {
+    "brand": "GT7",
+    "id": "X026840"
+  },
+  {
+    "brand": "GUANGDONG",
+    "id": "X000216"
+  },
+  {
+    "brand": "GUT TRAILER",
+    "id": "X027276"
+  },
+  {
+    "brand": "H&W",
+    "id": "X010438"
+  },
+  {
+    "brand": "HAFEI",
+    "id": "X000217"
+  },
+  {
+    "brand": "HAIMA",
+    "id": "X000218"
+  },
+  {
+    "brand": "HAIZHIMENG",
+    "id": "X027321"
+  },
+  {
+    "brand": "HANWOO",
+    "id": "X000219"
+  },
+  {
+    "brand": "HAOJIN",
+    "id": "X026675"
+  },
+  {
+    "brand": "HAOSTONE",
+    "id": "X012675"
+  },
+  {
+    "brand": "HAPERT",
+    "id": "X000687"
+  },
+  {
+    "brand": "HARLEY DAVIDSON",
+    "id": "X000220"
+  },
+  {
+    "brand": "HARTUNG",
+    "id": "X026898"
+  },
+  {
+    "brand": "HAVAL",
+    "id": "X013393"
+  },
+  {
+    "brand": "HAWTAI",
+    "id": "X000514"
+  },
+  {
+    "brand": "HEFEI",
+    "id": "X000221"
+  },
+  {
+    "brand": "HEINEMANN",
+    "id": "X000222"
+  },
+  {
+    "brand": "HERTOGHS",
+    "id": "X000223"
+  },
+  {
+    "brand": "HESS",
+    "id": "X000224"
+  },
+  {
+    "brand": "HEULIEZ",
+    "id": "X000225"
+  },
+  {
+    "brand": "HIAB",
+    "id": "X000226"
+  },
+  {
+    "brand": "HIDROMEK",
+    "id": "X000227"
+  },
+  {
+    "brand": "HIDROMEK",
+    "id": "X000341"
+  },
+  {
+    "brand": "HIGER",
+    "id": "X000228"
+  },
+  {
+    "brand": "HIGER QUAZAR",
+    "id": "X027306"
+  },
+  {
+    "brand": "HIGHVOLT",
+    "id": "X014936"
+  },
+  {
+    "brand": "HILO",
+    "id": "X000229"
+  },
+  {
+    "brand": "HINDUSTAN",
+    "id": "X000230"
+  },
+  {
+    "brand": "HINO",
+    "id": "X000231"
+  },
+  {
+    "brand": "HIPHI",
+    "id": "X027399"
+  },
+  {
+    "brand": "HITACHI",
+    "id": "X000232"
+  },
+  {
+    "brand": "HOBBY",
+    "id": "X000233"
+  },
+  {
+    "brand": "HOLDEN",
+    "id": "X000234"
+  },
+  {
+    "brand": "HONDA",
+    "id": "X000235"
+  },
+  {
+    "brand": "HONDA",
+    "id": "X000236"
+  },
+  {
+    "brand": "HONGQI",
+    "id": "X027347"
+  },
+  {
+    "brand": "HONGYAN",
+    "id": "X027365"
+  },
+  {
+    "brand": "HONLING",
+    "id": "X000237"
+  },
+  {
+    "brand": "HORS",
+    "id": "X005375"
+  },
+  {
+    "brand": "HOWER",
+    "id": "X027154"
+  },
+  {
+    "brand": "HOWO (SITRAK)",
+    "id": "X000238"
+  },
+  {
+    "brand": "HOZON",
+    "id": "X027185"
+  },
+  {
+    "brand": "HUABEI",
+    "id": "X000239"
+  },
+  {
+    "brand": "HUANDA",
+    "id": "X017057"
+  },
+  {
+    "brand": "HUANGHAI",
+    "id": "X000240"
+  },
+  {
+    "brand": "HUBEI",
+    "id": "X000241"
+  },
+  {
+    "brand": "HÜFFERMANN",
+    "id": "X011488"
+  },
+  {
+    "brand": "HUMMER",
+    "id": "X000242"
+  },
+  {
+    "brand": "HURST",
+    "id": "X000243"
+  },
+  {
+    "brand": "HUSQVARNA",
+    "id": "X000244"
+  },
+  {
+    "brand": "HWALLEY",
+    "id": "X027339"
+  },
+  {
+    "brand": "HYMER",
+    "id": "X000245"
+  },
+  {
+    "brand": "HYOSUNG",
+    "id": "X011612"
+  },
+  {
+    "brand": "HYUNDAI",
+    "id": "X000246"
+  },
+  {
+    "brand": "I-VAN",
+    "id": "X000264"
+  },
+  {
+    "brand": "IFN",
+    "id": "X000247"
+  },
+  {
+    "brand": "IKARBUS",
+    "id": "X000248"
+  },
+  {
+    "brand": "IKARUS",
+    "id": "X000249"
+  },
+  {
+    "brand": "IMECA",
+    "id": "X000250"
+  },
+  {
+    "brand": "IMYA-M",
+    "id": "X000251"
+  },
+  {
+    "brand": "INBESPENSDINI",
+    "id": "X000252"
+  },
+  {
+    "brand": "INBUS",
+    "id": "X000253"
+  },
+  {
+    "brand": "INDCAR",
+    "id": "X000254"
+  },
+  {
+    "brand": "INDIAN",
+    "id": "X011786"
+  },
+  {
+    "brand": "INFINITI",
+    "id": "X000255"
+  },
+  {
+    "brand": "INTERNATIONAL",
+    "id": "X000256"
+  },
+  {
+    "brand": "INTRALL",
+    "id": "X000257"
+  },
+  {
+    "brand": "IRAN KHODRO",
+    "id": "X000258"
+  },
+  {
+    "brand": "IRBIS",
+    "id": "X026955"
+  },
+  {
+    "brand": "IRISAR",
+    "id": "X000259"
+  },
+  {
+    "brand": "IRISBUS",
+    "id": "X000260"
+  },
+  {
+    "brand": "IRIZAR",
+    "id": "X000261"
+  },
+  {
+    "brand": "IRMSCHER",
+    "id": "X000262"
+  },
+  {
+    "brand": "ISUZU",
+    "id": "X000263"
+  },
+  {
+    "brand": "IVECO",
+    "id": "X000266"
+  },
+  {
+    "brand": "JAC",
+    "id": "X000268"
+  },
+  {
+    "brand": "JAECOO",
+    "id": "X027337"
+  },
+  {
+    "brand": "JAGUAR",
+    "id": "X000269"
+  },
+  {
+    "brand": "JANMIL",
+    "id": "X026628"
+  },
+  {
+    "brand": "JAWA",
+    "id": "X000270"
+  },
+  {
+    "brand": "JAYCO",
+    "id": "X000271"
+  },
+  {
+    "brand": "JCB",
+    "id": "X000272"
+  },
+  {
+    "brand": "JEEP",
+    "id": "X000273"
+  },
+  {
+    "brand": "JELCZ",
+    "id": "X000274"
+  },
+  {
+    "brand": "JENSEN",
+    "id": "X000275"
+  },
+  {
+    "brand": "JETOUR",
+    "id": "X026469"
+  },
+  {
+    "brand": "JIALING",
+    "id": "X000276"
+  },
+  {
+    "brand": "JIANGHUAN",
+    "id": "X000277"
+  },
+  {
+    "brand": "JIANGLING",
+    "id": "X000278"
+  },
+  {
+    "brand": "JIANGNAN",
+    "id": "X000279"
+  },
+  {
+    "brand": "JIEFANG",
+    "id": "X000280"
+  },
+  {
+    "brand": "JINBEI",
+    "id": "X000281"
+  },
+  {
+    "brand": "JINMA",
+    "id": "X027324"
+  },
+  {
+    "brand": "JLG",
+    "id": "X012819"
+  },
+  {
+    "brand": "JOHN DEERE",
+    "id": "X000282"
+  },
+  {
+    "brand": "JOHNNYPAG",
+    "id": "X000283"
+  },
+  {
+    "brand": "JOHNSTON SWEEPERS",
+    "id": "X000284"
+  },
+  {
+    "brand": "JONCKHEERE",
+    "id": "X000285"
+  },
+  {
+    "brand": "JONWAY",
+    "id": "X000286"
+  },
+  {
+    "brand": "KABUS",
+    "id": "X000287"
+  },
+  {
+    "brand": "KAF",
+    "id": "X000529"
+  },
+  {
+    "brand": "KAISER",
+    "id": "X000288"
+  },
+  {
+    "brand": "KAIWO",
+    "id": "X027379"
+  },
+  {
+    "brand": "KAIYI",
+    "id": "X027239"
+  },
+  {
+    "brand": "KAMAZ",
+    "id": "X000289"
+  },
+  {
+    "brand": "KAMMZ",
+    "id": "X000290"
+  },
+  {
+    "brand": "KANGAROO ELECTRO",
+    "id": "X008864"
+  },
+  {
+    "brand": "KAROSA",
+    "id": "X000291"
+  },
+  {
+    "brand": "KARPATY",
+    "id": "X000292"
+  },
+  {
+    "brand": "KÄSSBOHRER",
+    "id": "X000293"
+  },
+  {
+    "brand": "KATO",
+    "id": "X000294"
+  },
+  {
+    "brand": "KAUTEC",
+    "id": "X013406"
+  },
+  {
+    "brand": "KAVZ",
+    "id": "X000295"
+  },
+  {
+    "brand": "KAWASAKI",
+    "id": "X000296"
+  },
+  {
+    "brand": "KAYO",
+    "id": "X027236"
+  },
+  {
+    "brand": "KEEWAY",
+    "id": "X013441"
+  },
+  {
+    "brand": "KELBERG",
+    "id": "X000297"
+  },
+  {
+    "brand": "KENWORTH",
+    "id": "X000298"
+  },
+  {
+    "brand": "KIA",
+    "id": "X000299"
+  },
+  {
+    "brand": "KIELCE",
+    "id": "X000300"
+  },
+  {
+    "brand": "KING LONG",
+    "id": "X000301"
+  },
+  {
+    "brand": "KINLON",
+    "id": "X027342"
+  },
+  {
+    "brand": "KIP",
+    "id": "X000302"
+  },
+  {
+    "brand": "KKZ",
+    "id": "X000303"
+  },
+  {
+    "brand": "KLAAS",
+    "id": "X000304"
+  },
+  {
+    "brand": "KLINTSY",
+    "id": "X000305"
+  },
+  {
+    "brand": "KNAUS",
+    "id": "X000306"
+  },
+  {
+    "brand": "KNEWSTAR",
+    "id": "X027389"
+  },
+  {
+    "brand": "KOC",
+    "id": "X000307"
+  },
+  {
+    "brand": "KÖGEL",
+    "id": "X000308"
+  },
+  {
+    "brand": "KOLUMAN",
+    "id": "X005422"
+  },
+  {
+    "brand": "KOMATSU",
+    "id": "X000309"
+  },
+  {
+    "brand": "KORN KIPPERS",
+    "id": "X027186"
+  },
+  {
+    "brand": "KRAVTEX",
+    "id": "X000311"
+  },
+  {
+    "brand": "KREMIN+",
+    "id": "X027160"
+  },
+  {
+    "brand": "KROMHOUT",
+    "id": "X024231"
+  },
+  {
+    "brand": "KRONE",
+    "id": "X000313"
+  },
+  {
+    "brand": "KROSSI",
+    "id": "X001923"
+  },
+  {
+    "brand": "KRYSTAL COACH",
+    "id": "X013882"
+  },
+  {
+    "brand": "KTM",
+    "id": "X000314"
+  },
+  {
+    "brand": "KUPAVA",
+    "id": "X000315"
+  },
+  {
+    "brand": "KÜPPER-WEISSER",
+    "id": "X000068"
+  },
+  {
+    "brand": "KUTSENITS",
+    "id": "X000316"
+  },
+  {
+    "brand": "KYMCO",
+    "id": "X000317"
+  },
+  {
+    "brand": "KZAP",
+    "id": "X000318"
+  },
+  {
+    "brand": "KZKT",
+    "id": "X000319"
+  },
+  {
+    "brand": "LADA",
+    "id": "X000320"
+  },
+  {
+    "brand": "LADA-TOOL",
+    "id": "X000321"
+  },
+  {
+    "brand": "LAKER",
+    "id": "X027278"
+  },
+  {
+    "brand": "LAMBERET",
+    "id": "X000322"
+  },
+  {
+    "brand": "LAMBORGHINI",
+    "id": "X000323"
+  },
+  {
+    "brand": "LANCIA",
+    "id": "X000324"
+  },
+  {
+    "brand": "LAND KING",
+    "id": "X000325"
+  },
+  {
+    "brand": "LAND ROVER",
+    "id": "X000326"
+  },
+  {
+    "brand": "LANDMARK",
+    "id": "X000327"
+  },
+  {
+    "brand": "LANDWING",
+    "id": "X000328"
+  },
+  {
+    "brand": "LANGENDORF",
+    "id": "X000329"
+  },
+  {
+    "brand": "LARAG",
+    "id": "X000330"
+  },
+  {
+    "brand": "LASKI",
+    "id": "X027196"
+  },
+  {
+    "brand": "LATRE",
+    "id": "X000331"
+  },
+  {
+    "brand": "LAURA",
+    "id": "X000332"
+  },
+  {
+    "brand": "LAV",
+    "id": "X000333"
+  },
+  {
+    "brand": "LAZ",
+    "id": "X000334"
+  },
+  {
+    "brand": "LEAPMOTOR",
+    "id": "X005426"
+  },
+  {
+    "brand": "LEXUS",
+    "id": "X000335"
+  },
+  {
+    "brand": "LEYLAND",
+    "id": "X000336"
+  },
+  {
+    "brand": "LI XIANG",
+    "id": "X027232"
+  },
+  {
+    "brand": "LIAZ",
+    "id": "X000337"
+  },
+  {
+    "brand": "LIDER",
+    "id": "X027161"
+  },
+  {
+    "brand": "LIEBAO",
+    "id": "X011520"
+  },
+  {
+    "brand": "LIEBHERR",
+    "id": "X000340"
+  },
+  {
+    "brand": "LIFAN",
+    "id": "X000343"
+  },
+  {
+    "brand": "LIFAN",
+    "id": "X005423"
+  },
+  {
+    "brand": "LIFENG",
+    "id": "X014524"
+  },
+  {
+    "brand": "LINCOLN",
+    "id": "X000344"
+  },
+  {
+    "brand": "LINGBEN",
+    "id": "X021413"
+  },
+  {
+    "brand": "LINK TOUR",
+    "id": "X027360"
+  },
+  {
+    "brand": "LIUCONG",
+    "id": "X027246"
+  },
+  {
+    "brand": "LIVAN",
+    "id": "X027345"
+  },
+  {
+    "brand": "LOGEM",
+    "id": "X027151"
+  },
+  {
+    "brand": "LOHR",
+    "id": "X000345"
+  },
+  {
+    "brand": "LONCIN",
+    "id": "X005323"
+  },
+  {
+    "brand": "LOTOS",
+    "id": "X027126"
+  },
+  {
+    "brand": "LOTUS",
+    "id": "X000346"
+  },
+  {
+    "brand": "LOVOL",
+    "id": "X027370"
+  },
+  {
+    "brand": "LPRO",
+    "id": "X027171"
+  },
+  {
+    "brand": "LU FENG",
+    "id": "X000347"
+  },
+  {
+    "brand": "LUAZ",
+    "id": "X000348"
+  },
+  {
+    "brand": "LUBLIN",
+    "id": "X000349"
+  },
+  {
+    "brand": "LUNAR",
+    "id": "X014862"
+  },
+  {
+    "brand": "LUXGEN",
+    "id": "X027145"
+  },
+  {
+    "brand": "LYNK & CO",
+    "id": "X027376"
+  },
+  {
+    "brand": "M-HERO",
+    "id": "X027363"
+  },
+  {
+    "brand": "M1NSK",
+    "id": "X013285"
+  },
+  {
+    "brand": "MACK",
+    "id": "X000352"
+  },
+  {
+    "brand": "MAFERSA",
+    "id": "X000353"
+  },
+  {
+    "brand": "MAG",
+    "id": "X011190"
+  },
+  {
+    "brand": "MAGIRUS",
+    "id": "X000354"
+  },
+  {
+    "brand": "MAGYAR",
+    "id": "X000355"
+  },
+  {
+    "brand": "MAHINDRA",
+    "id": "X000356"
+  },
+  {
+    "brand": "MAKAR",
+    "id": "X026907"
+  },
+  {
+    "brand": "MAKINSAN",
+    "id": "X000357"
+  },
+  {
+    "brand": "MAN",
+    "id": "X000358"
+  },
+  {
+    "brand": "MANAC",
+    "id": "X027284"
+  },
+  {
+    "brand": "MANITOU",
+    "id": "X015193"
+  },
+  {
+    "brand": "MANITOU\\",
+    "id": "X015193"
+  },
+  {
+    "brand": "MAPLE",
+    "id": "X000359"
+  },
+  {
+    "brand": "MAPLELAWN",
+    "id": "X000360"
+  },
+  {
+    "brand": "MARAL",
+    "id": "X027157"
+  },
+  {
+    "brand": "MARBUS",
+    "id": "X000361"
+  },
+  {
+    "brand": "MARCOPOLO",
+    "id": "X000362"
+  },
+  {
+    "brand": "MARQUESS",
+    "id": "X000363"
+  },
+  {
+    "brand": "MART",
+    "id": "X000364"
+  },
+  {
+    "brand": "MARUSSIA",
+    "id": "X027011"
+  },
+  {
+    "brand": "MARUTI",
+    "id": "X000365"
+  },
+  {
+    "brand": "MARZ",
+    "id": "X000366"
+  },
+  {
+    "brand": "MASERATI",
+    "id": "X000367"
+  },
+  {
+    "brand": "MATRA",
+    "id": "X000368"
+  },
+  {
+    "brand": "MAURI",
+    "id": "X000369"
+  },
+  {
+    "brand": "MAXILODE",
+    "id": "X000370"
+  },
+  {
+    "brand": "MAXUS",
+    "id": "X000371"
+  },
+  {
+    "brand": "MAYBACH",
+    "id": "X000372"
+  },
+  {
+    "brand": "MAZ-MAN",
+    "id": "X000375"
+  },
+  {
+    "brand": "MAZDA",
+    "id": "X000374"
+  },
+  {
+    "brand": "MCI",
+    "id": "X000376"
+  },
+  {
+    "brand": "MCLAREN",
+    "id": "X001710"
+  },
+  {
+    "brand": "MCW",
+    "id": "X000377"
+  },
+  {
+    "brand": "MENARINI",
+    "id": "X000378"
+  },
+  {
+    "brand": "MENCI",
+    "id": "X000379"
+  },
+  {
+    "brand": "MERCEDES-AMG",
+    "id": "X000649"
+  },
+  {
+    "brand": "MERCEDES-BENZ",
+    "id": "X000380"
+  },
+  {
+    "brand": "MERCEDES-BENZ UNIMOG",
+    "id": "X006720"
+  },
+  {
+    "brand": "MERCURY",
+    "id": "X000381"
+  },
+  {
+    "brand": "MERKAVIM",
+    "id": "X000382"
+  },
+  {
+    "brand": "METACO",
+    "id": "X000383"
+  },
+  {
+    "brand": "METROCAB",
+    "id": "X027153"
+  },
+  {
+    "brand": "MEUSBURGER",
+    "id": "X015971"
+  },
+  {
+    "brand": "MG",
+    "id": "X027020"
+  },
+  {
+    "brand": "MICROCAR",
+    "id": "X023170"
+  },
+  {
+    "brand": "MIELLER",
+    "id": "X000384"
+  },
+  {
+    "brand": "MINI",
+    "id": "X000385"
+  },
+  {
+    "brand": "MINSK",
+    "id": "X000386"
+  },
+  {
+    "brand": "MIROFRET",
+    "id": "X000387"
+  },
+  {
+    "brand": "MITSUBISHI",
+    "id": "X000388"
+  },
+  {
+    "brand": "MITSUBISHI FUSO",
+    "id": "X000389"
+  },
+  {
+    "brand": "MITSUOKA",
+    "id": "X000390"
+  },
+  {
+    "brand": "MMVZ",
+    "id": "X000391"
+  },
+  {
+    "brand": "MMZ",
+    "id": "X000392"
+  },
+  {
+    "brand": "MOAZ",
+    "id": "X000393"
+  },
+  {
+    "brand": "MOL",
+    "id": "X000394"
+  },
+  {
+    "brand": "MONACO",
+    "id": "X000395"
+  },
+  {
+    "brand": "MONNIER",
+    "id": "X021152"
+  },
+  {
+    "brand": "MONO-TRANSSERVISS",
+    "id": "X000396"
+  },
+  {
+    "brand": "MONTRACON",
+    "id": "X000397"
+  },
+  {
+    "brand": "MORGAN",
+    "id": "X020686"
+  },
+  {
+    "brand": "MOTO GUZZI",
+    "id": "X000398"
+  },
+  {
+    "brand": "MOWAG",
+    "id": "X000400"
+  },
+  {
+    "brand": "MUDAN",
+    "id": "X000401"
+  },
+  {
+    "brand": "MÜLLERWAGEN",
+    "id": "X027316"
+  },
+  {
+    "brand": "MULTICAR",
+    "id": "X000402"
+  },
+  {
+    "brand": "MZKT",
+    "id": "X000403"
+  },
+  {
+    "brand": "MZSA",
+    "id": "X000404"
+  },
+  {
+    "brand": "MZSA",
+    "id": "X024911"
+  },
+  {
+    "brand": "NARKO",
+    "id": "X000405"
+  },
+  {
+    "brand": "NASTEVIA",
+    "id": "X017735"
+  },
+  {
+    "brand": "NAVECO",
+    "id": "X027230"
+  },
+  {
+    "brand": "NAVISTAR",
+    "id": "X000406"
+  },
+  {
+    "brand": "NAZAR TRAILER",
+    "id": "X027256"
+  },
+  {
+    "brand": "NEFAZ",
+    "id": "X000407"
+  },
+  {
+    "brand": "NEMAN",
+    "id": "X018785"
+  },
+  {
+    "brand": "NEOPLAN",
+    "id": "X000408"
+  },
+  {
+    "brand": "NEW FLYER",
+    "id": "X000409"
+  },
+  {
+    "brand": "NEW HOLLAND",
+    "id": "X027265"
+  },
+  {
+    "brand": "NIAZ",
+    "id": "X000586"
+  },
+  {
+    "brand": "NICOLAS",
+    "id": "X017015"
+  },
+  {
+    "brand": "NICOT",
+    "id": "X027266"
+  },
+  {
+    "brand": "NIFTY",
+    "id": "X017025"
+  },
+  {
+    "brand": "NISSAN",
+    "id": "X000410"
+  },
+  {
+    "brand": "NOBLE",
+    "id": "X000411"
+  },
+  {
+    "brand": "NORTH-BENZ",
+    "id": "X000412"
+  },
+  {
+    "brand": "NORTON",
+    "id": "X000413"
+  },
+  {
+    "brand": "NOVABUS",
+    "id": "X000414"
+  },
+  {
+    "brand": "NOVOSIBARZ",
+    "id": "X000415"
+  },
+  {
+    "brand": "NURSAN",
+    "id": "X017309"
+  },
+  {
+    "brand": "NYSA",
+    "id": "X000416"
+  },
+  {
+    "brand": "OASA",
+    "id": "X000417"
+  },
+  {
+    "brand": "OKA",
+    "id": "X000419"
+  },
+  {
+    "brand": "OLDSMOBILE",
+    "id": "X000420"
+  },
+  {
+    "brand": "OLTCIT",
+    "id": "X021765"
+  },
+  {
+    "brand": "OLYMPIAN",
+    "id": "X000421"
+  },
+  {
+    "brand": "OMAKS",
+    "id": "X015195"
+  },
+  {
+    "brand": "OMEPS",
+    "id": "X000422"
+  },
+  {
+    "brand": "OMODA",
+    "id": "X027228"
+  },
+  {
+    "brand": "ONEZHETS",
+    "id": "X027033"
+  },
+  {
+    "brand": "OPEL",
+    "id": "X000423"
+  },
+  {
+    "brand": "OPTARE",
+    "id": "X000424"
+  },
+  {
+    "brand": "ORION",
+    "id": "X000425"
+  },
+  {
+    "brand": "ORION",
+    "id": "X027308"
+  },
+  {
+    "brand": "ORLANDI",
+    "id": "X000426"
+  },
+  {
+    "brand": "OSHAN",
+    "id": "X027391"
+  },
+  {
+    "brand": "OTING",
+    "id": "X027348"
+  },
+  {
+    "brand": "OTOCAR",
+    "id": "X000427"
+  },
+  {
+    "brand": "OTOYOL",
+    "id": "X000428"
+  },
+  {
+    "brand": "OVI",
+    "id": "X000429"
+  },
+  {
+    "brand": "ÖZTAŞ",
+    "id": "X027175"
+  },
+  {
+    "brand": "PACTON",
+    "id": "X000430"
+  },
+  {
+    "brand": "PADANE",
+    "id": "X000431"
+  },
+  {
+    "brand": "PAGANI",
+    "id": "X000432"
+  },
+  {
+    "brand": "PEDA",
+    "id": "X027150"
+  },
+  {
+    "brand": "PEGASO",
+    "id": "X000434"
+  },
+  {
+    "brand": "PETERBILT",
+    "id": "X000435"
+  },
+  {
+    "brand": "PEUGEOT",
+    "id": "X000436"
+  },
+  {
+    "brand": "PEUGEOT",
+    "id": "X000437"
+  },
+  {
+    "brand": "PEZZAIOLI",
+    "id": "X004913"
+  },
+  {
+    "brand": "PGO",
+    "id": "X016502"
+  },
+  {
+    "brand": "PIACENZA",
+    "id": "X000438"
+  },
+  {
+    "brand": "PIAGGIO",
+    "id": "X000439"
+  },
+  {
+    "brand": "PLAXTON",
+    "id": "X000440"
+  },
+  {
+    "brand": "PLYMOUTH",
+    "id": "X000441"
+  },
+  {
+    "brand": "POLAR MOTORS",
+    "id": "X000442"
+  },
+  {
+    "brand": "POLAR STONE",
+    "id": "X027384"
+  },
+  {
+    "brand": "POLARIS",
+    "id": "X000443"
+  },
+  {
+    "brand": "POLESTAR",
+    "id": "X027184"
+  },
+  {
+    "brand": "PONTIAC",
+    "id": "X000444"
+  },
+  {
+    "brand": "PORSCHE",
+    "id": "X000445"
+  },
+  {
+    "brand": "PPM",
+    "id": "X018573"
+  },
+  {
+    "brand": "PRAGMATEC",
+    "id": "X027314"
+  },
+  {
+    "brand": "PREVOST",
+    "id": "X000448"
+  },
+  {
+    "brand": "PROMAVTO",
+    "id": "X000534"
+  },
+  {
+    "brand": "PRONAR",
+    "id": "X018786"
+  },
+  {
+    "brand": "PROTON",
+    "id": "X000449"
+  },
+  {
+    "brand": "PUTZMEISTER",
+    "id": "X000450"
+  },
+  {
+    "brand": "QBUS",
+    "id": "X000451"
+  },
+  {
+    "brand": "QINGQI",
+    "id": "X000452"
+  },
+  {
+    "brand": "RABA",
+    "id": "X000453"
+  },
+  {
+    "brand": "RACER",
+    "id": "X020606"
+  },
+  {
+    "brand": "RAF",
+    "id": "X000454"
+  },
+  {
+    "brand": "RAKOS",
+    "id": "X000455"
+  },
+  {
+    "brand": "RATO",
+    "id": "X027237"
+  },
+  {
+    "brand": "RAVON",
+    "id": "X026906"
+  },
+  {
+    "brand": "REAL",
+    "id": "X000456"
+  },
+  {
+    "brand": "REMOLQUES GUILLAMÓN",
+    "id": "X019610"
+  },
+  {
+    "brand": "RENAULT",
+    "id": "X000457"
+  },
+  {
+    "brand": "RENDERS",
+    "id": "X000458"
+  },
+  {
+    "brand": "RESPO",
+    "id": "X019791"
+  },
+  {
+    "brand": "REX",
+    "id": "X027326"
+  },
+  {
+    "brand": "RIDA",
+    "id": "X000459"
+  },
+  {
+    "brand": "RIEJU",
+    "id": "X000460"
+  },
+  {
+    "brand": "RIGA",
+    "id": "X000461"
+  },
+  {
+    "brand": "RIGAS DIZELIS",
+    "id": "X000462"
+  },
+  {
+    "brand": "RISING",
+    "id": "X003020"
+  },
+  {
+    "brand": "RIVIAN",
+    "id": "X027264"
+  },
+  {
+    "brand": "ROAD KING",
+    "id": "X000463"
+  },
+  {
+    "brand": "ROAZ",
+    "id": "X000464"
+  },
+  {
+    "brand": "ROBUR",
+    "id": "X000465"
+  },
+  {
+    "brand": "RODNIK",
+    "id": "X000466"
+  },
+  {
+    "brand": "ROLFO",
+    "id": "X000467"
+  },
+  {
+    "brand": "ROLLS ROYCE",
+    "id": "X000468"
+  },
+  {
+    "brand": "ROS ROCA",
+    "id": "X000469"
+  },
+  {
+    "brand": "ROSTRAK",
+    "id": "X027006"
+  },
+  {
+    "brand": "ROVER",
+    "id": "X000470"
+  },
+  {
+    "brand": "RYDWAN",
+    "id": "X026627"
+  },
+  {
+    "brand": "RZGA",
+    "id": "X000471"
+  },
+  {
+    "brand": "SAAB",
+    "id": "X000472"
+  },
+  {
+    "brand": "SAIPA",
+    "id": "X020577"
+  },
+  {
+    "brand": "SAME",
+    "id": "X027281"
+  },
+  {
+    "brand": "SAMOTLOR",
+    "id": "X000591"
+  },
+  {
+    "brand": "SAMRO",
+    "id": "X000473"
+  },
+  {
+    "brand": "SAMSUNG",
+    "id": "X000474"
+  },
+  {
+    "brand": "SANGWOO",
+    "id": "X000475"
+  },
+  {
+    "brand": "SANOK",
+    "id": "X000476"
+  },
+  {
+    "brand": "SANTANA",
+    "id": "X000477"
+  },
+  {
+    "brand": "SANY",
+    "id": "X020685"
+  },
+  {
+    "brand": "SAP",
+    "id": "X027031"
+  },
+  {
+    "brand": "SARIS",
+    "id": "X000479"
+  },
+  {
+    "brand": "SARMAT",
+    "id": "X000480"
+  },
+  {
+    "brand": "SATURN",
+    "id": "X000482"
+  },
+  {
+    "brand": "SAVUYARD",
+    "id": "X000483"
+  },
+  {
+    "brand": "SCANIA",
+    "id": "X000484"
+  },
+  {
+    "brand": "SCHMITZ",
+    "id": "X000485"
+  },
+  {
+    "brand": "SCHWARZMÜLLER",
+    "id": "X000486"
+  },
+  {
+    "brand": "SCION",
+    "id": "X000487"
+  },
+  {
+    "brand": "SDC",
+    "id": "X000488"
+  },
+  {
+    "brand": "SEAGRAVE",
+    "id": "X015706"
+  },
+  {
+    "brand": "SEAT",
+    "id": "X000489"
+  },
+  {
+    "brand": "SEAZ",
+    "id": "X000490"
+  },
+  {
+    "brand": "SENKE REGULMOTO",
+    "id": "X011073"
+  },
+  {
+    "brand": "SESPEL",
+    "id": "X027026"
+  },
+  {
+    "brand": "SETRA",
+    "id": "X000492"
+  },
+  {
+    "brand": "SFAKIANAKIS",
+    "id": "X000493"
+  },
+  {
+    "brand": "SHAANXI",
+    "id": "X000494"
+  },
+  {
+    "brand": "SHACMAN",
+    "id": "X000495"
+  },
+  {
+    "brand": "SHAHAB KHODRO",
+    "id": "X001936"
+  },
+  {
+    "brand": "SHANGHAI",
+    "id": "X000496"
+  },
+  {
+    "brand": "SHANTUI",
+    "id": "X027374"
+  },
+  {
+    "brand": "SHARK",
+    "id": "X027300"
+  },
+  {
+    "brand": "SHELBY",
+    "id": "X000497"
+  },
+  {
+    "brand": "SHENLONG",
+    "id": "X000498"
+  },
+  {
+    "brand": "SHENMA",
+    "id": "X000499"
+  },
+  {
+    "brand": "SHERP",
+    "id": "X027109"
+  },
+  {
+    "brand": "SHILI",
+    "id": "X000500"
+  },
+  {
+    "brand": "SHINERAY",
+    "id": "X005425"
+  },
+  {
+    "brand": "SHUANGHUAN",
+    "id": "X000501"
+  },
+  {
+    "brand": "SHUCHI",
+    "id": "X000502"
+  },
+  {
+    "brand": "SICAR",
+    "id": "X000503"
+  },
+  {
+    "brand": "SICCAR",
+    "id": "X000504"
+  },
+  {
+    "brand": "SILACH",
+    "id": "X000505"
+  },
+  {
+    "brand": "SISU",
+    "id": "X000506"
+  },
+  {
+    "brand": "ŠKODA",
+    "id": "X000508"
+  },
+  {
+    "brand": "SKYGO",
+    "id": "X005434"
+  },
+  {
+    "brand": "SKYWELL",
+    "id": "X000351"
+  },
+  {
+    "brand": "SMART",
+    "id": "X000509"
+  },
+  {
+    "brand": "SMARTECO",
+    "id": "X027019"
+  },
+  {
+    "brand": "SMZ",
+    "id": "X014521"
+  },
+  {
+    "brand": "SOLARIS",
+    "id": "X000510"
+  },
+  {
+    "brand": "SOLARIS",
+    "id": "X027362"
+  },
+  {
+    "brand": "SOLBUS",
+    "id": "X000511"
+  },
+  {
+    "brand": "SOLLERS",
+    "id": "X027241"
+  },
+  {
+    "brand": "SOMMER",
+    "id": "X000512"
+  },
+  {
+    "brand": "SOR",
+    "id": "X000515"
+  },
+  {
+    "brand": "SOUEAST",
+    "id": "X000516"
+  },
+  {
+    "brand": "SOUL",
+    "id": "X012677"
+  },
+  {
+    "brand": "SPARTAN",
+    "id": "X000517"
+  },
+  {
+    "brand": "SPIJKSTAAL",
+    "id": "X000603"
+  },
+  {
+    "brand": "SPITZER",
+    "id": "X000604"
+  },
+  {
+    "brand": "SPORTSMAN",
+    "id": "X000605"
+  },
+  {
+    "brand": "SPUTNIK",
+    "id": "X027132"
+  },
+  {
+    "brand": "SSANGYONG",
+    "id": "X000606"
+  },
+  {
+    "brand": "SST",
+    "id": "X000513"
+  },
+  {
+    "brand": "STALKER",
+    "id": "X020578"
+  },
+  {
+    "brand": "STARTRANS",
+    "id": "X000607"
+  },
+  {
+    "brand": "STEELBEAR",
+    "id": "X000608"
+  },
+  {
+    "brand": "STELS",
+    "id": "X027401"
+  },
+  {
+    "brand": "STEMA",
+    "id": "X000609"
+  },
+  {
+    "brand": "STERLING",
+    "id": "X000610"
+  },
+  {
+    "brand": "STEYR",
+    "id": "X000611"
+  },
+  {
+    "brand": "STIMULA",
+    "id": "X000612"
+  },
+  {
+    "brand": "STORTI",
+    "id": "X000613"
+  },
+  {
+    "brand": "STUDEBAKER",
+    "id": "X000614"
+  },
+  {
+    "brand": "SUBARU",
+    "id": "X000615"
+  },
+  {
+    "brand": "SULTANA",
+    "id": "X000616"
+  },
+  {
+    "brand": "SUNLONG",
+    "id": "X000618"
+  },
+  {
+    "brand": "SUNSUNDEGUI",
+    "id": "X000619"
+  },
+  {
+    "brand": "SUZUKI",
+    "id": "X000620"
+  },
+  {
+    "brand": "SUZUKI",
+    "id": "X000621"
+  },
+  {
+    "brand": "SVAN",
+    "id": "X022785"
+  },
+  {
+    "brand": "SVARZ",
+    "id": "X000622"
+  },
+  {
+    "brand": "SVIFT TANK",
+    "id": "X027216"
+  },
+  {
+    "brand": "SVYATOVIT",
+    "id": "X000623"
+  },
+  {
+    "brand": "SWIFT",
+    "id": "X022822"
+  },
+  {
+    "brand": "SZAP",
+    "id": "X000624"
+  },
+  {
+    "brand": "TABBERT",
+    "id": "X000625"
+  },
+  {
+    "brand": "TADANO",
+    "id": "X000626"
+  },
+  {
+    "brand": "TALBOT",
+    "id": "X000628"
+  },
+  {
+    "brand": "TALSON",
+    "id": "X000629"
+  },
+  {
+    "brand": "TAM",
+    "id": "X000630"
+  },
+  {
+    "brand": "TANK",
+    "id": "X027229"
+  },
+  {
+    "brand": "TAOTAO",
+    "id": "X026728"
+  },
+  {
+    "brand": "TATA",
+    "id": "X000631"
+  },
+  {
+    "brand": "TATRA",
+    "id": "X000632"
+  },
+  {
+    "brand": "TAZ",
+    "id": "X000633"
+  },
+  {
+    "brand": "TAZZARI",
+    "id": "X027357"
+  },
+  {
+    "brand": "TECNOBUS",
+    "id": "X000634"
+  },
+  {
+    "brand": "TEMSA",
+    "id": "X000635"
+  },
+  {
+    "brand": "TERBERG",
+    "id": "X000636"
+  },
+  {
+    "brand": "TEREX",
+    "id": "X000637"
+  },
+  {
+    "brand": "TESLA",
+    "id": "X000638"
+  },
+  {
+    "brand": "THOMAS",
+    "id": "X000639"
+  },
+  {
+    "brand": "TIANMA",
+    "id": "X000640"
+  },
+  {
+    "brand": "TIANYE",
+    "id": "X000641"
+  },
+  {
+    "brand": "TIEMA",
+    "id": "X000642"
+  },
+  {
+    "brand": "TIFFIN",
+    "id": "X000643"
+  },
+  {
+    "brand": "TIGARBO",
+    "id": "X000644"
+  },
+  {
+    "brand": "TMC",
+    "id": "X000645"
+  },
+  {
+    "brand": "TMZ",
+    "id": "X000646"
+  },
+  {
+    "brand": "TOMEZ",
+    "id": "X027013"
+  },
+  {
+    "brand": "TONAR",
+    "id": "X000647"
+  },
+  {
+    "brand": "TOYOTA",
+    "id": "X000648"
+  },
+  {
+    "brand": "TRABOSA",
+    "id": "X000650"
+  },
+  {
+    "brand": "TRAILOR",
+    "id": "X000651"
+  },
+  {
+    "brand": "TRASCO",
+    "id": "X000652"
+  },
+  {
+    "brand": "TRECOL",
+    "id": "X027059"
+  },
+  {
+    "brand": "TRIUMPH",
+    "id": "X000653"
+  },
+  {
+    "brand": "TROBUS",
+    "id": "X000654"
+  },
+  {
+    "brand": "TROUILLET",
+    "id": "X000655"
+  },
+  {
+    "brand": "TRUKSPRO",
+    "id": "X027268"
+  },
+  {
+    "brand": "TSM",
+    "id": "X000656"
+  },
+  {
+    "brand": "TSP",
+    "id": "X000658"
+  },
+  {
+    "brand": "TSR",
+    "id": "X000659"
+  },
+  {
+    "brand": "TVAZ",
+    "id": "X000661"
+  },
+  {
+    "brand": "TVM",
+    "id": "X000662"
+  },
+  {
+    "brand": "TVR",
+    "id": "X000663"
+  },
+  {
+    "brand": "TVS",
+    "id": "X015001"
+  },
+  {
+    "brand": "TАГАЗ",
+    "id": "X000627"
+  },
+  {
+    "brand": "ULIANOVETS",
+    "id": "X000665"
+  },
+  {
+    "brand": "UNIMOD",
+    "id": "X027103"
+  },
+  {
+    "brand": "UNSINN",
+    "id": "X008742"
+  },
+  {
+    "brand": "URT",
+    "id": "X026999"
+  },
+  {
+    "brand": "US TOWER",
+    "id": "X015604"
+  },
+  {
+    "brand": "UTILITY",
+    "id": "X000669"
+  },
+  {
+    "brand": "UVZ",
+    "id": "X027004"
+  },
+  {
+    "brand": "UZOTOYOL",
+    "id": "X000670"
+  },
+  {
+    "brand": "VAL",
+    "id": "X000671"
+  },
+  {
+    "brand": "VALDAI",
+    "id": "X026995"
+  },
+  {
+    "brand": "VALTRA",
+    "id": "X025191"
+  },
+  {
+    "brand": "VAN HOOL",
+    "id": "X000672"
+  },
+  {
+    "brand": "VARGASHI",
+    "id": "X000556"
+  },
+  {
+    "brand": "VAUXHALL",
+    "id": "X000673"
+  },
+  {
+    "brand": "VDL BERKHOF",
+    "id": "X000674"
+  },
+  {
+    "brand": "VENTO",
+    "id": "X005424"
+  },
+  {
+    "brand": "VENTO",
+    "id": "X025314"
+  },
+  {
+    "brand": "VENUCIA",
+    "id": "X027022"
+  },
+  {
+    "brand": "VERITA",
+    "id": "X000675"
+  },
+  {
+    "brand": "VERMEER",
+    "id": "X000676"
+  },
+  {
+    "brand": "VESPA",
+    "id": "X000677"
+  },
+  {
+    "brand": "VETTER",
+    "id": "X000678"
+  },
+  {
+    "brand": "VIGOR",
+    "id": "X000679"
+  },
+  {
+    "brand": "VIKING",
+    "id": "X027261"
+  },
+  {
+    "brand": "VIPER",
+    "id": "X027238"
+  },
+  {
+    "brand": "VOLGABUS",
+    "id": "X027200"
+  },
+  {
+    "brand": "VOLKSWAGEN",
+    "id": "X000681"
+  },
+  {
+    "brand": "VOLTA MACCHINE",
+    "id": "X027323"
+  },
+  {
+    "brand": "VOLVO",
+    "id": "X000682"
+  },
+  {
+    "brand": "VOLZHANIN",
+    "id": "X000683"
+  },
+  {
+    "brand": "VORTEX",
+    "id": "X000684"
+  },
+  {
+    "brand": "VOYAH",
+    "id": "X027227"
+  },
+  {
+    "brand": "VZTM",
+    "id": "X000685"
+  },
+  {
+    "brand": "WABASH",
+    "id": "X000686"
+  },
+  {
+    "brand": "WAGENBOUW",
+    "id": "X013284"
+  },
+  {
+    "brand": "WANFENG",
+    "id": "X000688"
+  },
+  {
+    "brand": "WANSHIDA",
+    "id": "X000689"
+  },
+  {
+    "brand": "WEEKEND",
+    "id": "X021164"
+  },
+  {
+    "brand": "WELTMEISTER",
+    "id": "X027388"
+  },
+  {
+    "brand": "WERKER",
+    "id": "X000690"
+  },
+  {
+    "brand": "WESTERN STAR",
+    "id": "X000691"
+  },
+  {
+    "brand": "WESTFALIA",
+    "id": "X000692"
+  },
+  {
+    "brand": "WEY",
+    "id": "X027361"
+  },
+  {
+    "brand": "WIELTON",
+    "id": "X000693"
+  },
+  {
+    "brand": "WIESE",
+    "id": "X000694"
+  },
+  {
+    "brand": "WIESMANN",
+    "id": "X000695"
+  },
+  {
+    "brand": "WONJAN",
+    "id": "X005432"
+  },
+  {
+    "brand": "WULING",
+    "id": "X000696"
+  },
+  {
+    "brand": "XCITE",
+    "id": "X027366"
+  },
+  {
+    "brand": "XCMG",
+    "id": "X000697"
+  },
+  {
+    "brand": "XGMA",
+    "id": "X027372"
+  },
+  {
+    "brand": "XIAOMI",
+    "id": "X027400"
+  },
+  {
+    "brand": "XINGXING",
+    "id": "X027309"
+  },
+  {
+    "brand": "XINKAI",
+    "id": "X000698"
+  },
+  {
+    "brand": "XMOTOS",
+    "id": "X027234"
+  },
+  {
+    "brand": "XPENG",
+    "id": "X005433"
+  },
+  {
+    "brand": "XUGONG",
+    "id": "X000699"
+  },
+  {
+    "brand": "YAAZ",
+    "id": "X000700"
+  },
+  {
+    "brand": "YALCIN",
+    "id": "X000701"
+  },
+  {
+    "brand": "YAMAHA",
+    "id": "X000702"
+  },
+  {
+    "brand": "YANGZI",
+    "id": "X000703"
+  },
+  {
+    "brand": "YAROVIT",
+    "id": "X000704"
+  },
+  {
+    "brand": "YCACO",
+    "id": "X000705"
+  },
+  {
+    "brand": "YTO",
+    "id": "X027375"
+  },
+  {
+    "brand": "YUEJIN",
+    "id": "X000706"
+  },
+  {
+    "brand": "YUGO",
+    "id": "X000707"
+  },
+  {
+    "brand": "YURGINETS",
+    "id": "X000708"
+  },
+  {
+    "brand": "YUTONG",
+    "id": "X000709"
+  },
+  {
+    "brand": "ZAMS",
+    "id": "X000657"
+  },
+  {
+    "brand": "ZEEKR",
+    "id": "X027344"
+  },
+  {
+    "brand": "ZHEJIANG",
+    "id": "X000711"
+  },
+  {
+    "brand": "ZHENHUA",
+    "id": "X000712"
+  },
+  {
+    "brand": "ZHONG HUA",
+    "id": "X000713"
+  },
+  {
+    "brand": "ZHONG TONG",
+    "id": "X000714"
+  },
+  {
+    "brand": "ZHONGXING",
+    "id": "X000715"
+  },
+  {
+    "brand": "ZID",
+    "id": "X000716"
+  },
+  {
+    "brand": "ZIL",
+    "id": "X000717"
+  },
+  {
+    "brand": "ZIL-SAAZ",
+    "id": "X000718"
+  },
+  {
+    "brand": "ZIU",
+    "id": "X000719"
+  },
+  {
+    "brand": "ZONDA",
+    "id": "X000720"
+  },
+  {
+    "brand": "ZOOM LION",
+    "id": "X000721"
+  },
+  {
+    "brand": "ZOTYE",
+    "id": "X027017"
+  },
+  {
+    "brand": "ZREMB",
+    "id": "X000722"
+  },
+  {
+    "brand": "ZX AUTO",
+    "id": "X000723"
+  },
+  {
+    "brand": "АВТОКАМ",
+    "id": "X026823"
+  },
+  {
+    "brand": "АВТОС",
+    "id": "X027385"
+  },
+  {
+    "brand": "АГПСЕРВ",
+    "id": "X027244"
+  },
+  {
+    "brand": "АЗЛК",
+    "id": "X000039"
+  },
+  {
+    "brand": "АЛТАЙ",
+    "id": "X027298"
+  },
+  {
+    "brand": "АЛЯСКА",
+    "id": "X015196"
+  },
+  {
+    "brand": "АМЗ",
+    "id": "X027194"
+  },
+  {
+    "brand": "АМКОДОР",
+    "id": "X000016"
+  },
+  {
+    "brand": "АМС",
+    "id": "X027313"
+  },
+  {
+    "brand": "АТС",
+    "id": "X027295"
+  },
+  {
+    "brand": "БАЛТМОТОРС",
+    "id": "X027203"
+  },
+  {
+    "brand": "БАТЫР",
+    "id": "X027329"
+  },
+  {
+    "brand": "БЕЛАРУСЬ",
+    "id": "X027170"
+  },
+  {
+    "brand": "БКМ",
+    "id": "X003197"
+  },
+  {
+    "brand": "БЛЮМИНГ",
+    "id": "X027307"
+  },
+  {
+    "brand": "БОБЁР",
+    "id": "X027173"
+  },
+  {
+    "brand": "БРОНТО",
+    "id": "X000075"
+  },
+  {
+    "brand": "ВИКИНГ",
+    "id": "X027328"
+  },
+  {
+    "brand": "ВИС",
+    "id": "X000680"
+  },
+  {
+    "brand": "ВОССТАНОВЛЕННЫЙ АВТОМОБИЛЬ",
+    "id": "X027292"
+  },
+  {
+    "brand": "ВТЗМ",
+    "id": "X027189"
+  },
+  {
+    "brand": "ГАЗ",
+    "id": "X000195"
+  },
+  {
+    "brand": "ГАЛИЧАНИН",
+    "id": "X000193"
+  },
+  {
+    "brand": "ГУРАН",
+    "id": "X027168"
+  },
+  {
+    "brand": "ДИЗЕЛЬ-С",
+    "id": "X026923"
+  },
+  {
+    "brand": "Ё-MOBIL",
+    "id": "X026931"
+  },
+  {
+    "brand": "ЕЛАЗ",
+    "id": "X000158"
+  },
+  {
+    "brand": "ЕНОТ",
+    "id": "X027291"
+  },
+  {
+    "brand": "ЗАЗ",
+    "id": "X000710"
+  },
+  {
+    "brand": "ЗСА",
+    "id": "X026929"
+  },
+  {
+    "brand": "ИВАНОВЕЦ",
+    "id": "X000265"
+  },
+  {
+    "brand": "ИЖ",
+    "id": "X000267"
+  },
+  {
+    "brand": "КАМАЗ",
+    "id": "X000289"
+  },
+  {
+    "brand": "КАНОНИР",
+    "id": "X027169"
+  },
+  {
+    "brand": "КБ МОТО",
+    "id": "X027317"
+  },
+  {
+    "brand": "КМЗ",
+    "id": "X026861"
+  },
+  {
+    "brand": "КОЛЬЧУГА",
+    "id": "X027209"
+  },
+  {
+    "brand": "КОМБАТ",
+    "id": "X026903"
+  },
+  {
+    "brand": "КОММАШ",
+    "id": "X000555"
+  },
+  {
+    "brand": "КОНАЛЮ",
+    "id": "X000310"
+  },
+  {
+    "brand": "КОРМЗ",
+    "id": "X027210"
+  },
+  {
+    "brand": "КРАЗ",
+    "id": "X000312"
+  },
+  {
+    "brand": "КРЕМЕНЬ31",
+    "id": "X027331"
+  },
+  {
+    "brand": "ЛЕВ",
+    "id": "X027289"
+  },
+  {
+    "brand": "ЛИАЗ",
+    "id": "X024870"
+  },
+  {
+    "brand": "ЛУИДОР",
+    "id": "X000350"
+  },
+  {
+    "brand": "МАЗ",
+    "id": "X000373"
+  },
+  {
+    "brand": "МЕРКАТОР",
+    "id": "X027081"
+  },
+  {
+    "brand": "МОСКВИЧ",
+    "id": "X000039"
+  },
+  {
+    "brand": "МОТОВИЛИХА",
+    "id": "X000399"
+  },
+  {
+    "brand": "МУРАВЕЙ",
+    "id": "X027349"
+  },
+  {
+    "brand": "НАЗ",
+    "id": "X026908"
+  },
+  {
+    "brand": "НиАЗ",
+    "id": "X018871"
+  },
+  {
+    "brand": "НИЖЕГОРОДЕЦ",
+    "id": "X000595"
+  },
+  {
+    "brand": "ОДАЗ",
+    "id": "X000418"
+  },
+  {
+    "brand": "ОМЗ",
+    "id": "X027243"
+  },
+  {
+    "brand": "ОНИКС",
+    "id": "X027285"
+  },
+  {
+    "brand": "ОСА",
+    "id": "X027255"
+  },
+  {
+    "brand": "ПАВАМ",
+    "id": "X027296"
+  },
+  {
+    "brand": "ПАЗ",
+    "id": "X000433"
+  },
+  {
+    "brand": "ПАТРИОТМОТО",
+    "id": "X027287"
+  },
+  {
+    "brand": "ПГ",
+    "id": "X027273"
+  },
+  {
+    "brand": "ПГМФ",
+    "id": "X027283"
+  },
+  {
+    "brand": "ПКТС",
+    "id": "X027381"
+  },
+  {
+    "brand": "ПРЕСТИЖ",
+    "id": "X027311"
+  },
+  {
+    "brand": "РМ",
+    "id": "X027245"
+  },
+  {
+    "brand": "РУСИЧ",
+    "id": "X027332"
+  },
+  {
+    "brand": "САМАНГАН",
+    "id": "X026977"
+  },
+  {
+    "brand": "САР",
+    "id": "X000478"
+  },
+  {
+    "brand": "САРЗ (СЕМАР)",
+    "id": "X000491"
+  },
+  {
+    "brand": "САТ",
+    "id": "X000481"
+  },
+  {
+    "brand": "СЕМАЗ",
+    "id": "X027249"
+  },
+  {
+    "brand": "СИБЕВРОВЭН",
+    "id": "X027220"
+  },
+  {
+    "brand": "СИЛАНТ",
+    "id": "X019793"
+  },
+  {
+    "brand": "СИМАЗ",
+    "id": "X027356"
+  },
+  {
+    "brand": "СКИФ",
+    "id": "X000507"
+  },
+  {
+    "brand": "СПЕКТР-АВТО",
+    "id": "X000592"
+  },
+  {
+    "brand": "СПМ",
+    "id": "X027392"
+  },
+  {
+    "brand": "СПУТНИК",
+    "id": "X027187"
+  },
+  {
+    "brand": "СПУТНИК",
+    "id": "X027305"
+  },
+  {
+    "brand": "СТРОЙДОРМАШ",
+    "id": "X000561"
+  },
+  {
+    "brand": "СУМОТОРИ",
+    "id": "X000617"
+  },
+  {
+    "brand": "ТЕГРУСС",
+    "id": "X027373"
+  },
+  {
+    "brand": "ТЕХНИКА",
+    "id": "X026853"
+  },
+  {
+    "brand": "ТЗА",
+    "id": "X000570"
+  },
+  {
+    "brand": "ТУЛА",
+    "id": "X000660"
+  },
+  {
+    "brand": "УАЗ",
+    "id": "X000664"
+  },
+  {
+    "brand": "УГЛИЧМАШ",
+    "id": "X027251"
+  },
+  {
+    "brand": "УЗСТ",
+    "id": "X026896"
+  },
+  {
+    "brand": "УРАЛ",
+    "id": "X000666"
+  },
+  {
+    "brand": "УРАЛ",
+    "id": "X000667"
+  },
+  {
+    "brand": "УРАЛ-IVECO",
+    "id": "X000668"
+  },
+  {
+    "brand": "ХАЗ",
+    "id": "X027352"
+  },
+  {
+    "brand": "ХАНТ",
+    "id": "X027110"
+  },
+  {
+    "brand": "ЧАЗ",
+    "id": "X027252"
+  },
+  {
+    "brand": "ЧАЙКА-СЕРВИС",
+    "id": "X000602"
+  },
+  {
+    "brand": "ШЕЛЬФ",
+    "id": "X010460"
+  },
+  {
+    "brand": "ШЗТМ",
+    "id": "X027208"
+  },
+  {
+    "brand": "ЭТАЛОН",
+    "id": "X021714"
+  },
+  {
+    "brand": "ЮНИСКАФ",
+    "id": "X027393"
+  }
+]

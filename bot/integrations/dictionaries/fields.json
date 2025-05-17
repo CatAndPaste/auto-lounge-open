@@ -1,0 +1,416 @@
+[
+  {
+    "id": "vin",
+    "mean": "Идентификационный номер",
+    "block": "basic",
+    "position": 1
+  },
+  {
+    "id": "checkDigit",
+    "mean": "Контрольный символ",
+    "block": "basic",
+    "position": 2
+  },
+  {
+    "id": "checkDigitMeans",
+    "mean": "Значение контрольного символа",
+    "block": "basic",
+    "position": 3
+  },
+  {
+    "id": "brand",
+    "mean": "Марка",
+    "block": "basic",
+    "position": 4
+  },
+  {
+    "id": "model",
+    "mean": "Модель",
+    "block": "basic",
+    "position": 5
+  },
+  {
+    "id": "modification",
+    "mean": "Модификация",
+    "block": "basic",
+    "position": 6
+  },
+  {
+    "id": "originalBodyName",
+    "mean": "Оригинальное название кузова",
+    "block": "basic",
+    "position": 7
+  },
+  {
+    "id": "generation",
+    "mean": "Поколение модели",
+    "block": "basic",
+    "position": 8
+  },
+  {
+    "id": "bodyName",
+    "mean": "Код модели",
+    "block": "basic",
+    "position": 9
+  },
+  {
+    "id": "segment",
+    "mean": "Класс транспортного средства",
+    "block": "basic",
+    "position": 10
+  },
+  {
+    "id": "vehicleType",
+    "mean": "Тип транспортного средства",
+    "block": "basic",
+    "position": 11
+  },
+  {
+    "id": "body",
+    "mean": "Тип кузова",
+    "block": "basic",
+    "position": 12
+  },
+  {
+    "id": "doors",
+    "mean": "Количество дверей",
+    "block": "basic",
+    "position": 13
+  },
+  {
+    "id": "roof",
+    "mean": "Крыша",
+    "block": "basic",
+    "position": 14
+  },
+  {
+    "id": "trim",
+    "mean": "Комплектация",
+    "block": "basic",
+    "position": 15
+  },
+  {
+    "id": "steering",
+    "mean": "Расположение рулевой колонки",
+    "block": "basic",
+    "position": 16
+  },
+  {
+    "id": "purpose",
+    "mean": "Назначение",
+    "block": "basic",
+    "position": 17
+  },
+  {
+    "id": "chassisMake",
+    "mean": "Марка шасси",
+    "block": "basic",
+    "position": 18
+  },
+  {
+    "id": "chassisModel",
+    "mean": "Модель шасси",
+    "block": "basic",
+    "position": 19
+  },
+  {
+    "id": "addData",
+    "mean": "Доп. информация для спецтехники",
+    "block": "basic",
+    "position": 20
+  },
+  {
+    "id": "category",
+    "mean": "Категория ТС",
+    "block": "basic",
+    "position": 21
+  },
+  {
+    "id": "brandID",
+    "mean": "Идентификатор марки",
+    "block": "basic",
+    "position": 22
+  },
+  {
+    "id": "modelID",
+    "mean": "Идентификатор модели",
+    "block": "basic",
+    "position": 23
+  },
+  {
+    "id": "titleNoRUS",
+    "mean": "Шаблон номера российского ПТС",
+    "block": "basic",
+    "position": 24
+  },
+  {
+    "id": "startYear",
+    "mean": "Начало производства",
+    "block": "dates",
+    "position": 1
+  },
+  {
+    "id": "produceDate",
+    "mean": "Дата производства",
+    "block": "dates",
+    "position": 2
+  },
+  {
+    "id": "modelYear",
+    "mean": "Модельный год",
+    "block": "dates",
+    "position": 3
+  },
+  {
+    "id": "finishYear",
+    "mean": "Окончание производства",
+    "block": "dates",
+    "position": 4
+  },
+  {
+    "id": "gear",
+    "mean": "Тип КПП",
+    "block": "transmission",
+    "position": 1
+  },
+  {
+    "id": "speeds",
+    "mean": "Количество передач",
+    "block": "transmission",
+    "position": 2
+  },
+  {
+    "id": "originalGearName",
+    "mean": "Серия КПП",
+    "block": "transmission",
+    "position": 3
+  },
+  {
+    "id": "drive",
+    "mean": "Тип привода",
+    "block": "transmission",
+    "position": 4
+  },
+  {
+    "id": "originalDriveName",
+    "mean": "Название привода",
+    "block": "transmission",
+    "position": 5
+  },
+  {
+    "id": "engineSeries",
+    "mean": "Серия двигателя",
+    "block": "engine",
+    "position": 1
+  },
+  {
+    "id": "enType",
+    "mean": "Тип двигателя",
+    "block": "engine",
+    "position": 2
+  },
+  {
+    "id": "fuelType",
+    "mean": "Тип используемого топлива",
+    "block": "engine",
+    "position": 3
+  },
+  {
+    "id": "aspiration",
+    "mean": "Наличие и тип наддува",
+    "block": "engine",
+    "position": 4
+  },
+  {
+    "id": "intercooler",
+    "mean": "Охладитель наддувочного воздуха",
+    "block": "engine",
+    "position": 5
+  },
+  {
+    "id": "supplySystem",
+    "mean": "Система питания",
+    "block": "engine",
+    "position": 6
+  },
+  {
+    "id": "engineVolume",
+    "mean": "Объём двигателя, куб.см",
+    "block": "engine",
+    "position": 7
+  },
+  {
+    "id": "lineup",
+    "mean": "Компоновка двигателя",
+    "block": "engine",
+    "position": 8
+  },
+  {
+    "id": "camshafts",
+    "mean": "Тип привода ГРМ",
+    "block": "engine",
+    "position": 9
+  },
+  {
+    "id": "valves",
+    "mean": "Количество клапанов",
+    "block": "engine",
+    "position": 10
+  },
+  {
+    "id": "valveTiming",
+    "mean": "Система изменения фаз газораспределения",
+    "block": "engine",
+    "position": 11
+  },
+  {
+    "id": "enginePower",
+    "mean": "Мощность",
+    "block": "engine",
+    "position": 12
+  },
+  {
+    "id": "engineTorque",
+    "mean": "Крутящий момент",
+    "block": "engine",
+    "position": 13
+  },
+  {
+    "id": "measureStandard",
+    "mean": "Стандарт определения мощности и момента",
+    "block": "engine",
+    "position": 14
+  },
+  {
+    "id": "engineEmission",
+    "mean": "Соответствие экологическим нормам",
+    "block": "engine",
+    "position": 15
+  },
+  {
+    "id": "engineFuelrate",
+    "mean": "Расход топлива",
+    "block": "engine",
+    "position": 16
+  },
+  {
+    "id": "compression",
+    "mean": "Степень сжатия",
+    "block": "engine",
+    "position": 17
+  },
+  {
+    "id": "engineDescription",
+    "mean": "Дополнительная информация",
+    "block": "engine",
+    "position": 18
+  },
+  {
+    "id": "motorType",
+    "mean": "Тип электромотора",
+    "block": "engine",
+    "position": 19
+  },
+  {
+    "id": "motorsCount",
+    "mean": "Количество электромоторов",
+    "block": "engine",
+    "position": 20
+  },
+  {
+    "id": "batteryType",
+    "mean": "Тип батареи",
+    "block": "engine",
+    "position": 21
+  },
+  {
+    "id": "batteryCapacity",
+    "mean": "Ёмкость батареи, кВт·ч",
+    "block": "engine",
+    "position": 22
+  },
+  {
+    "id": "motorSeries",
+    "mean": "Серия элекромотора",
+    "block": "engine",
+    "position": 23
+  },
+  {
+    "id": "motorEmission",
+    "mean": "Соответствие экологическим нормам (электромотор)",
+    "block": "engine",
+    "position": 24
+  },
+  {
+    "id": "motorTorque",
+    "mean": "Крутящий момент электромотора",
+    "block": "engine",
+    "position": 25
+  },
+  {
+    "id": "cilDeactivateSys",
+    "mean": "Система отключения цилиндров",
+    "block": "engine",
+    "position": 25
+  },
+  {
+    "id": "motorPower",
+    "mean": "Мощность электромотора",
+    "block": "engine",
+    "position": 25
+  },
+  {
+    "id": "motorMeasureStandard",
+    "mean": "Стандарт определения мощности и момента (электромотор)",
+    "block": "engine",
+    "position": 26
+  },
+  {
+    "id": "cilDeactivateType",
+    "mean": "Тип системы отключения цилиндров",
+    "block": "engine",
+    "position": 26
+  },
+  {
+    "id": "motorFuelrate",
+    "mean": "Расход электроэнергии",
+    "block": "engine",
+    "position": 27
+  },
+  {
+    "id": "countryOfOrigin",
+    "mean": "Страна происхождения",
+    "block": "assembly",
+    "position": 1
+  },
+  {
+    "id": "market",
+    "mean": "Рынок сбыта",
+    "block": "assembly",
+    "position": 2
+  },
+  {
+    "id": "assemblyCountry",
+    "mean": "Страна сборки",
+    "block": "assembly",
+    "position": 3
+  },
+  {
+    "id": "assemblyRegion",
+    "mean": "Город (и регион) сборки",
+    "block": "assembly",
+    "position": 4
+  },
+  {
+    "id": "assemblyCity",
+    "mean": "Город сборки",
+    "block": "assembly",
+    "position": 5
+  },
+  {
+    "id": "assemblyPlantName",
+    "mean": "Название сборочного завода",
+    "block": "assembly",
+    "position": 6
+  }
+]

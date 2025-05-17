@@ -1,0 +1,142 @@
+[
+  {
+    "id": "absentService",
+    "mean": "Данный сервис отсутствует"
+  },
+  {
+    "id": "absentSubscriber",
+    "mean": "Подписчик не найден"
+  },
+  {
+    "id": "checkSymolDetectionFail",
+    "mean": "При проверке контрольного символа произошла ошибка"
+  },
+  {
+    "id": "closedService",
+    "mean": "Сервис недоступен для подписчика"
+  },
+  {
+    "id": "dailyLimitExceeded",
+    "mean": "Превышен дневной лимит запросов"
+  },
+  {
+    "id": "dailyLimitExeed",
+    "mean": "Превышен дневной лимит запросов"
+  },
+  {
+    "id": "decoderUnavailable",
+    "mean": "Сервис расшифровки VIN недоступен для подписчика"
+  },
+  {
+    "id": "dictWrongID",
+    "mean": "Неверный ID словаря"
+  },
+  {
+    "id": "duplicateSubscriber",
+    "mean": "Обнаружен дубликат ID подписчика"
+  },
+  {
+    "id": "emptyVIN",
+    "mean": "VIN не указан"
+  },
+  {
+    "id": "enteredCorrectVIN",
+    "mean": "VIN был указан корректно (нормализация не потребовалась)"
+  },
+  {
+    "id": "errorLoadingDictionary",
+    "mean": "Ошибка загрузки справочника из БД"
+  },
+  {
+    "id": "EVdetected",
+    "mean": "Обнаружена электрическая/гибридная модель транспортного средства"
+  },
+  {
+    "id": "idAbsent",
+    "mean": "ID подписчика не указан"
+  },
+  {
+    "id": "internalError",
+    "mean": "Внутренняя ошибка"
+  },
+  {
+    "id": "keyIsOK",
+    "mean": "Ключ верный"
+  },
+  {
+    "id": "limitExceeded",
+    "mean": "Превышен общий лимит запросов на месяц"
+  },
+  {
+    "id": "limitExeed",
+    "mean": "Превышен общий лимит запросов на месяц"
+  },
+  {
+    "id": "manufNotFound",
+    "mean": "Автопроизводитель не найден"
+  },
+  {
+    "id": "needToPay",
+    "mean": "Доступ заблокирован по причине просрочки платежа"
+  },
+  {
+    "id": "noDataToUpdate",
+    "mean": "Данные для обновления отсутствуют"
+  },
+  {
+    "id": "normalizeIsOK",
+    "mean": "VIN нормализован"
+  },
+  {
+    "id": "not17symbols",
+    "mean": "VIN должен содержать строго 17 символов"
+  },
+  {
+    "id": "rottenKey",
+    "mean": "Ключ просрочен"
+  },
+  {
+    "id": "subscriberCreationError",
+    "mean": "При создании подписчика произошла ошибка"
+  },
+  {
+    "id": "subscriberNameExist",
+    "mean": "Подписчик с таким именем уже существует"
+  },
+  {
+    "id": "subscriberNotFound",
+    "mean": "Подписчик не найден"
+  },
+  {
+    "id": "undefinedKey",
+    "mean": "Ключ неверный"
+  },
+  {
+    "id": "undefinedParameter",
+    "mean": "Передан неизвестный параметр для обновления"
+  },
+  {
+    "id": "undefinedService",
+    "mean": "Сервис не поддерживается"
+  },
+  {
+    "id": "undefinedTariffType",
+    "mean": "Неизвестный тариф у подписчика"
+  },
+  {
+    "id": "underconstruction",
+    "mean": "Сервис ещё в разработке"
+  },
+  {
+    "id": "vinWasCorrect",
+    "mean": "VIN был скорректирован (недопустимые символы заменены на правильные)"
+  },
+  {
+    "id": "wrongIdOrServiceType",
+    "mean": "Не указан ID подписчика или ID сервиса"
+  },
+  {
+    "id": "wrongMask-…..",
+    "mean": "Внутренняя ошибка №2"
+  }
+]

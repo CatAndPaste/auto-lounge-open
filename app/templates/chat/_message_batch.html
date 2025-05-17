@@ -1,0 +1,16 @@
+{% if has_more %}
+<div id="loader"
+     class="loader"
+     hx-get="/chat/{{ user_id }}/{{ request_id or 0 }}/list?page={{ page + 1 }}"
+     hx-trigger="intersect once"
+     hx-swap="outerHTML"
+     hx-target="this"
+     hx-disabled="true"></div>
+{% endif %}
+{% for m in messages %}
+{% if m.type.value == 'catalog' %}
+  {% include "chat/_message_offer.html" %}
+{% else %}
+    {% include "chat/_message.html" %}
+{% endif %}
+{% endfor %}

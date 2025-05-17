@@ -1,0 +1,335 @@
+:root {
+    --primary-color: #fef9ee;
+    --secondary-color: #fdf0d5;
+    --header-background: #003049;
+    --accent-color: #c1121f;
+    --content-color: #2d3748;
+    --background-color: #f7fafc;
+    --footer-background: #ffffff;
+    --font-family: 'Inter';
+    --transition-duration: 0.3s;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-family), sans-serif;
+    background-color: var(--background-color);
+    color: var(--content-color);
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    min-width: 25rem;
+}
+
+header {
+    background-color: var(--header-background);
+    border-bottom: 1px solid #e2e8f0;
+    padding: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 3rem;
+}
+
+header h1 {
+    font-size: 1.5rem;
+    color: var(--primary-color);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 1.5rem;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--secondary-color);
+    transition: color var(--transition-duration);
+}
+
+nav a:hover {
+    color: var(--primary-color);
+}
+
+nav a.active {
+    color: var(--primary-color);
+}
+
+main {
+    flex: 1;
+    padding: 2rem;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+footer {
+    background-color: var(--footer-background);
+    border-top: 1px solid #e2e8f0;
+    text-align: center;
+    padding: 1rem;
+    font-size: 0.9rem;
+    color: #718096;
+}
+
+form {
+    background: #fff;
+    padding: 2rem;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    max-width: 400px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+form label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+}
+
+form input {
+    width: 100%;
+    padding: 0.5rem;
+    margin-bottom: 1rem;
+    border: 1px solid #cbd5e0;
+    border-radius: 4px;
+}
+
+form button {
+    width: 100%;
+    padding: 0.75rem;
+    border: none;
+    border-radius: 4px;
+    background-color: #4a90e2;
+    color: #fff;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color var(--transition-duration);
+}
+
+form button:hover {
+    background-color: #357ab7;
+}
+
+.btn-danger {
+    background-color: var(--accent-color);
+    color: #fff;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    transition: background-color var(--transition-duration);
+}
+
+.btn-danger:hover {
+    color: #fff;
+    background-color: #c53030;
+}
+
+@media (max-width: 768px) {
+    nav ul {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+}
+
+
+.add-user-form {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem;
+    background-color: #fff;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+    max-width: 100%;
+}
+
+.add-user-form input {
+    flex: 1;
+    padding: 0.5rem;
+    border: 1px solid #cbd5e0;
+    border-radius: 4px;
+    margin-bottom: 0;
+}
+
+.add-user-form button {
+    width: auto;
+    padding: 0.5rem 1rem;
+    border: none;
+    border-radius: 4px;
+    background-color: #4a90e2;
+    color: #fff;
+    cursor: pointer;
+    transition: background-color var(--transition-duration);
+}
+
+.add-user-form button:hover {
+    background-color: #357ab7;
+}
+
+.separator {
+    border: none;
+    border-top: 2px solid #e2e8f0;
+    margin: 2rem 0;
+}
+
+.private-user {
+    padding: 1rem;
+    margin-bottom: 1rem;
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.private-user .user-comment {
+    font-size: 1.1rem;
+    margin-bottom: 0.5rem;
+}
+
+.private-user .user-guide {
+    margin-bottom: 0.5rem;
+}
+
+.private-user .user-guide a {
+    color: #357ab7;
+    text-decoration: none;
+    transition: color var(--transition-duration);
+}
+
+.private-user .user-guide a:hover {
+    text-decoration: underline;
+}
+
+.private-user .user-key {
+    font-family: monospace;
+    background: #f1f1f1;
+    padding: 0.5rem;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color var(--transition-duration);
+}
+
+.private-user .user-key:hover {
+    background: #e2e2e2;
+}
+
+.delete-button {
+    margin-top: 1rem;
+    background-color: var(--accent-color);
+    color: #fff;
+    padding: 0.5rem 1rem;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color var(--transition-duration);
+}
+
+.delete-button:hover {
+    background-color: #c53030;
+}
+
+.table-container {
+    overflow-x: auto;
+    margin-top: 1rem;
+}
+
+.servers-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 2rem;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.servers-table thead {
+    background-color: var(--header-background);
+    color: var(--primary-color);
+}
+
+.servers-table th,
+.servers-table td {
+    padding: 0.75rem 1rem;
+    text-align: left;
+}
+
+.servers-table tbody tr {
+    background-color: #fff;
+    transition: background-color var(--transition-duration);
+}
+
+.servers-table tbody tr:nth-child(even) {
+    background-color: var(--background-color);
+}
+
+.servers-table tbody tr:hover {
+    background-color: #e2e8f0;
+}
+
+.status-online {
+    display: inline-block;
+    padding: 0.25rem 0.5rem;
+    border-radius: 4px;
+    background-color: #48bb78;
+    color: #fff;
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.thread-grid{
+    display:grid;
+    grid-template-columns: 3fr 2fr;
+    gap:10px;
+    max-width:100%;
+}
+
+.thread-grid > * {
+    min-width: 0;
+}
+
+.mobile-tabs {
+    display: none;
+}
+
+
+@media (max-width: 768px) {
+    .mobile-tabs {
+        display: flex;
+        gap: 8px;
+        margin-bottom: 12px;
+    }
+
+    .mobile-tabs button {
+        flex: 1;
+        padding: 8px 0;
+        border: none;
+        border-radius: 8px;
+        background: #e2e8f0;
+    }
+
+    .mobile-tabs button.active {
+        background: #0088cc;
+        color: #fff;
+    }
+
+    .thread-grid {
+        grid-template-columns:1fr;
+    }
+
+    #chatTab[data-hide],
+    #infoTab[data-hide] {
+        display: none;
+    }
+
+    #chatTab, #infoTab {
+        overflow-y: auto;
+    }
+}

@@ -1,0 +1,48 @@
+<li class="order-card">
+  <header style="background-color: #f6faff; border: none; border-radius: 8px;">
+    <span class="oid">№{{ o.id }}</span>
+    <span class="price">{{ '%0.0f ₽'|format(o.total_price or 0) }}</span>
+  </header>
+
+  <p><b>Телефон:</b>
+     {{ o.request.user.phone_number if o.request and o.request.user.phone_number else '-' }}
+  </p>
+
+  <p><b>Статус:</b>
+    <form hx-post="/orders/{{ o.id }}/status"
+          hx-target="this" hx-swap="outerHTML" hx-trigger="change">
+      <select name="status">
+        {% for st in statuses %}
+          <option value="{{ st.name }}" {{ 'selected' if st == o.status else '' }}>
+            {{ st.value }}
+          </option>
+        {% endfor %}
+      </select>
+    </form>
+  </p>
+
+  <p>
+    <b>Создан:</b> {{ o.created_at | localtime }}<br>
+    <b>Изменён:</b> {{ o.updated_at | localtime }}
+  </p>
+
+  <details>
+    <summary style="cursor:pointer">
+        Товаров: {{ o.ordered_items|length }}
+    </summary>
+    <ul class="items">
+      {% for it in o.ordered_items %}
+        <li>
+          {{ it.name or "-" }} ({{ it.supplier_name or "-" }}) x{{ it.quantity }} -
+          {{ '%0.0f₽'|format((it.price or 0) * (it.quantity or 0)) }}
+        </li>
+      {% endfor %}
+    </ul>
+  </details>
+
+  <p class="chat-link">
+    <a href="/chat/{{ o.request.user.id if o.request else o.messages[0].user_id }}/{{ o.request_id or 0 }}">
+      Перейти к заявке
+    </a>
+  </p>
+</li>

@@ -1,0 +1,370 @@
+[
+  {
+    "value": "Angola",
+    "mean": "Ангола"
+  },
+  {
+    "value": "Argentina",
+    "mean": "Аргентина"
+  },
+  {
+    "value": "Australia",
+    "mean": "Австралия"
+  },
+  {
+    "value": "Austria",
+    "mean": "Австрия"
+  },
+  {
+    "value": "Azerbaijan",
+    "mean": "Азербайджан"
+  },
+  {
+    "value": "Bangladesh",
+    "mean": "Бангладеш"
+  },
+  {
+    "value": "Belarus",
+    "mean": "Белоруссия"
+  },
+  {
+    "value": "Belgium",
+    "mean": "Бельгия"
+  },
+  {
+    "value": "Botswana",
+    "mean": "Ботсвана"
+  },
+  {
+    "value": "Brazil",
+    "mean": "Бразилия"
+  },
+  {
+    "value": "Bulgaria",
+    "mean": "Болгария"
+  },
+  {
+    "value": "Cameroon",
+    "mean": "Камерун"
+  },
+  {
+    "value": "Canada",
+    "mean": "Канада"
+  },
+  {
+    "value": "Chile",
+    "mean": "Чили"
+  },
+  {
+    "value": "China",
+    "mean": "Китай"
+  },
+  {
+    "value": "Colombia",
+    "mean": "Колумбия"
+  },
+  {
+    "value": "Croatia",
+    "mean": "Хорватия"
+  },
+  {
+    "value": "Cyprus",
+    "mean": "Кипр"
+  },
+  {
+    "value": "Czech Republic",
+    "mean": "Чехия"
+  },
+  {
+    "value": "Denmark",
+    "mean": "Дания"
+  },
+  {
+    "value": "Ecuador",
+    "mean": "Эквадор"
+  },
+  {
+    "value": "Egypt",
+    "mean": "Египет"
+  },
+  {
+    "value": "El Salvador",
+    "mean": "Сальвадор"
+  },
+  {
+    "value": "England",
+    "mean": "Англия"
+  },
+  {
+    "value": "Estonia",
+    "mean": "Эстония"
+  },
+  {
+    "value": "Finland",
+    "mean": "Финляндия"
+  },
+  {
+    "value": "France",
+    "mean": "Франция"
+  },
+  {
+    "value": "Germany",
+    "mean": "ФРГ"
+  },
+  {
+    "value": "Greece",
+    "mean": "Греция"
+  },
+  {
+    "value": "Guatemala",
+    "mean": "Гватемала"
+  },
+  {
+    "value": "Hungary",
+    "mean": "Венгрия"
+  },
+  {
+    "value": "India",
+    "mean": "Индия"
+  },
+  {
+    "value": "Indonesia",
+    "mean": "Индонезия"
+  },
+  {
+    "value": "Iran",
+    "mean": "Иран"
+  },
+  {
+    "value": "Ireland",
+    "mean": "Ирландия"
+  },
+  {
+    "value": "Israel",
+    "mean": "Израиль"
+  },
+  {
+    "value": "Italy",
+    "mean": "Италия"
+  },
+  {
+    "value": "Ivory Coast",
+    "mean": "Кот-д’Ивуар"
+  },
+  {
+    "value": "Japan",
+    "mean": "Япония"
+  },
+  {
+    "value": "Jordan",
+    "mean": "Иордания"
+  },
+  {
+    "value": "Kazakhstan",
+    "mean": "Казахстан"
+  },
+  {
+    "value": "Kenya",
+    "mean": "Кения"
+  },
+  {
+    "value": "Kirghizia",
+    "mean": "Киргизия"
+  },
+  {
+    "value": "Latvia",
+    "mean": "Латвия"
+  },
+  {
+    "value": "Lesotho",
+    "mean": "Лесото"
+  },
+  {
+    "value": "Lithuania",
+    "mean": "Литва"
+  },
+  {
+    "value": "Luxembourg",
+    "mean": "Люксембург"
+  },
+  {
+    "value": "Macedonia",
+    "mean": "Македония"
+  },
+  {
+    "value": "Madagascar",
+    "mean": "Мадагаскар"
+  },
+  {
+    "value": "Malaysia",
+    "mean": "Малайзия"
+  },
+  {
+    "value": "Mauritius",
+    "mean": "Маврикий"
+  },
+  {
+    "value": "Mexico",
+    "mean": "Мексика"
+  },
+  {
+    "value": "Moldavia",
+    "mean": "Молдавия"
+  },
+  {
+    "value": "Moldova",
+    "mean": "Молдавия"
+  },
+  {
+    "value": "Morocco",
+    "mean": "Морокко"
+  },
+  {
+    "value": "Namibia",
+    "mean": "Намибия"
+  },
+  {
+    "value": "Netherlands",
+    "mean": "Нидерланды"
+  },
+  {
+    "value": "New Zealand",
+    "mean": "Новая Зеландия"
+  },
+  {
+    "value": "no data",
+    "mean": "данные отсутствуют"
+  },
+  {
+    "value": "Norway",
+    "mean": "Норвегия"
+  },
+  {
+    "value": "Pakistan",
+    "mean": "Пакистан"
+  },
+  {
+    "value": "Philippines",
+    "mean": "Филиппины"
+  },
+  {
+    "value": "Poland",
+    "mean": "Польша"
+  },
+  {
+    "value": "Portugal",
+    "mean": "Португалия"
+  },
+  {
+    "value": "Puerto Rico",
+    "mean": "Пуэрто-Рико"
+  },
+  {
+    "value": "Romania",
+    "mean": "Румыния"
+  },
+  {
+    "value": "Russia",
+    "mean": "Россия"
+  },
+  {
+    "value": "Saudi Arabia",
+    "mean": "Саудовская Аравия"
+  },
+  {
+    "value": "Serbia-Montenegro",
+    "mean": "Сербия и Черногория"
+  },
+  {
+    "value": "Singapore",
+    "mean": "Сингапур"
+  },
+  {
+    "value": "Slovakia",
+    "mean": "Словакия"
+  },
+  {
+    "value": "Slovenia",
+    "mean": "Словения"
+  },
+  {
+    "value": "South Africa",
+    "mean": "ЮАР"
+  },
+  {
+    "value": "South Korea",
+    "mean": "Южная Корея"
+  },
+  {
+    "value": "Spain",
+    "mean": "Испания"
+  },
+  {
+    "value": "Sweden",
+    "mean": "Швеция"
+  },
+  {
+    "value": "Switzerland",
+    "mean": "Швейцария"
+  },
+  {
+    "value": "Taiwan",
+    "mean": "Тайвань"
+  },
+  {
+    "value": "Thailand",
+    "mean": "Тайланд"
+  },
+  {
+    "value": "Tunisia",
+    "mean": "Тунис"
+  },
+  {
+    "value": "Turkey",
+    "mean": "Турция"
+  },
+  {
+    "value": "Ukraine",
+    "mean": "Украина"
+  },
+  {
+    "value": "undefined",
+    "mean": "значение не определено"
+  },
+  {
+    "value": "United Arab Emirates",
+    "mean": "ОАЭ"
+  },
+  {
+    "value": "United Kingdom",
+    "mean": "Великобритания"
+  },
+  {
+    "value": "United States",
+    "mean": "США"
+  },
+  {
+    "value": "Uruguay",
+    "mean": "Уругвай"
+  },
+  {
+    "value": "Uzbekistan",
+    "mean": "Узбекистан"
+  },
+  {
+    "value": "Venezuela",
+    "mean": "Венесуэла"
+  },
+  {
+    "value": "Vietnam",
+    "mean": "Вьетнам"
+  },
+  {
+    "value": "Yugoslavia",
+    "mean": "Югославия"
+  },
+  {
+    "value": "Zambia",
+    "mean": "Замбия"
+  }
+]

@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+
+{% block title %}Главная страница{% endblock %}
+
+{% block content %}
+<h2>Статус</h2>
+{% if meta and meta.username %}
+<p><strong>Имя:</strong> {{ meta.first_name }}<br>
+    <strong>Ссылка:</strong>
+    <a href="https://t.me/{{ meta.username }}" target="_blank">
+        @{{ meta.username }}</a></p>
+{% else %}
+<p><em>Информация о боте отсутствует</em></p>
+{% endif %}
+
+{% if meta %}
+{% set ok = meta.is_active %}
+<p>
+    <strong>Состояние:</strong>
+    <span style="color:{{ 'green' if ok else 'red' }}">
+      {{ 'Доступен' if ok else 'Недоступен' }}
+    </span>
+</p>
+<p><small>Последнее изменение: {{ meta.updated_at | localtime }}</small></p>
+{% endif %}
+{% endblock %}

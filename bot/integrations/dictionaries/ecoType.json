@@ -1,0 +1,22 @@
+[
+  {
+    "value": "electric",
+    "mean": "только электричество"
+  },
+  {
+    "value": "hydrogen",
+    "mean": "водород"
+  },
+  {
+    "value": "ignitionBioGas",
+    "mean": "био- или газовое топливо"
+  },
+  {
+    "value": "ignitionHybrid",
+    "mean": "электрический привод совместно с другим двигателем"
+  },
+  {
+    "value": "ignitionOil",
+    "mean": "только нефтяное топливо"
+  }
+]

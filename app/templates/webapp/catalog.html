@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+    <title>Каталог</title>
+    <style>
+        :root {
+            --color-text: #2d3748;
+            --color-bg: #f7fafc;
+            --color-card-bg: #ffffff;
+            --color-btn-primary: #0088cc;
+            --color-btn-primary-hov: #007ab8;
+            --color-add: #2ac546;
+            --color-add-hov: #24a13b;
+            --color-remove: #ff3b30;
+            --color-remove-hov: #e02a27;
+            --font-family: 'Inter', sans-serif;
+            --transition-duration: .25s;
+            --order-bar-h: 72px;
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0
+        }
+
+        html, body {
+            height: 100%
+        }
+
+        body {
+            position: relative;
+            font-family: var(--font-family);
+            background: var(--color-bg);
+            color: var(--color-text);
+            line-height: 1.55;
+            min-width: 256px;
+            -webkit-font-smoothing: antialiased;
+            text-rendering: optimizeLegibility
+        }
+
+        main.container {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: var(--order-bar-h);
+            overflow-y: auto;
+            padding: 16px;
+            overscroll-behavior: contain
+        }
+
+        main.container::-webkit-scrollbar {
+            width: 8px
+        }
+
+        main.container::-webkit-scrollbar-thumb {
+            background: #cbd5e0;
+            border-radius: 4px
+        }
+
+        h2.category-name {
+            font-size: 1.125rem;
+            font-weight: 600;
+            margin-bottom: 8px
+        }
+
+        section.category {
+            margin-top: 24px
+        }
+
+        section.category:first-child {
+            margin-top: 0
+        }
+
+        article.product {
+            background: var(--color-card-bg);
+            border-radius: 8px;
+            padding: 12px;
+            margin-bottom: 8px;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, .08);
+            transition: transform var(--transition-duration) ease
+        }
+
+        @media (motion-safe: reduce) {
+            article.product {
+                transition: none
+            }
+        }
+
+        article.product:active {
+            transform: scale(.98)
+        }
+
+        .product-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 8px
+        }
+
+        .product-info {
+            font-size: .875rem;
+            margin-bottom: 8px
+        }
+
+        .controls {
+            display: flex;
+            align-items: center;
+            gap: 4px;
+            margin-bottom: 4px
+        }
+
+        .qty-control {
+            display: flex;
+            align-items: center
+        }
+
+        .qty-btn {
+            width: 28px;
+            height: 28px;
+            font-size: 18px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: background var(--transition-duration);
+            color: #fff
+        }
+
+        .qty-btn.plus {
+            background: var(--color-add)
+        }
+
+        .qty-btn.minus {
+            background: var(--color-remove)
+        }
+
+        .qty-btn.disabled {
+            background: var(--color-text);
+            cursor: default
+        }
+
+        .qty-btn:not(.disabled):hover {
+            filter: brightness(.95)
+        }
+
+        .qty-input {
+            width: 48px;
+            height: 28px;
+            text-align: center;
+            border: 1px solid #cbd5e0;
+            border-radius: 4px;
+            font-size: .875rem;
+            margin: 0 4px
+        }
+
+        .item-total {
+            font-size: .875rem;
+            font-weight: 600;
+            text-align: right;
+            margin-top: 4px
+        }
+
+        footer.order-bar{
+          position:fixed;left:0;right:0;bottom:8px;
+          background:var(--color-card-bg);
+          padding:8px 12px calc(env(safe-area-inset-bottom)+12px);
+          border-top:1px solid #e2e8f0;box-shadow:0 -1px 3px rgba(0,0,0,.1);
+
+          display:flex;flex-direction:column;gap:8px;
+        }
+
+        .subtotal {
+            width:100%;
+            text-align:right;
+            font-size:1rem;
+            font-weight:600;
+            padding-right: 0.5rem;
+            margin:0;
+        }
+
+        .disclaimer {
+            font-size: 0.8rem;
+            color: #555;
+            text-align: center;
+        }
+
+        .order-btn{
+          width:100%;max-width:480px;
+          padding:12px;border:none;border-radius:6px;
+          background:var(--color-btn-primary);color:#fff;
+          font-size:1rem;cursor:pointer;
+          transition:background var(--transition-duration);
+        }
+
+        .order-btn:disabled {
+            background: #ccc;
+            cursor: default;
+            flex: 1 0 auto;
+            width: 100%;
+            max-width: 480px
+        }
+
+        .order-btn:not(:disabled):hover {
+            background: var(--color-btn-primary-hov)
+        }
+    </style>
+</head>
+<body>
+<main class="container" id="catalog"></main>
+<footer class="order-bar" id="orderBar">
+    <span class="subtotal" id="subtotal">&nbsp;</span>
+    <span class="disclaimer"><i>Цена и наличие актуальны на момент отправки каталога менеджером</i></span>
+    <button class="order-btn" id="orderBtn" disabled>Сформировать заказ</button>
+</footer>
+
+<script>
+    (function waitReady(r = 0) {
+        if (window.Telegram?.WebApp?.initData) {
+            startApp();
+            return;
+        }
+        if (r < 40) {
+            return setTimeout(() => waitReady(r + 1), 100);
+        }
+        document.body.innerHTML = '<p style="font:16px/1.4 sans-serif;text-align:center;margin-top:2rem">Пожалуйста, вернитесь в Telegram</p>';
+    })();
+
+    function startApp() {
+        window.Telegram.WebApp.expand();
+        window.APP_DATA = {offerId: {{ offer_id }}, items: {{ items|tojson|safe }}};
+        const rawItems = APP_DATA.items;
+
+        const grouped = new Map();
+        for (const it of rawItems) {
+            if (!grouped.has(it.title)) grouped.set(it.title, []);
+            grouped.get(it.title).push(it);
+        }
+        const data = Array.from(grouped, ([name, products]) => ({name, products}));
+        const productById = new Map();
+        data.forEach(c => c.products.forEach(p => productById.set(p.id, p)));
+        const state = new Map();
+
+        const catalogEl = document.getElementById('catalog');
+        const subtotalEl = document.getElementById('subtotal');
+        const orderBtn = document.getElementById('orderBtn');
+        const orderBar = document.getElementById('orderBar');
+
+        function setBarH() {
+            document.documentElement.style.setProperty('--order-bar-h',
+                (orderBar.getBoundingClientRect().height + 8) + 'px');
+        }
+
+        setBarH();
+        new ResizeObserver(setBarH).observe(orderBar);
+        new ResizeObserver(ent => document.documentElement.style.setProperty('--order-bar-h', orderBar.getBoundingClientRect().height + 'px')).observe(orderBar);
+
+        function renderCatalog() {
+            const frag = document.createDocumentFragment();
+            data.forEach(cat => {
+                const catEl = document.createElement('section');
+                catEl.className = 'category';
+                catEl.innerHTML = `<h2 class="category-name">${cat.name}</h2>`;
+                cat.products.forEach(prod => {
+                    const qty = state.get(prod.id) || 0;
+                    const plusDisabled = qty >= prod.available;
+                    const minusDisabled = qty <= 0;
+                    const deliveryNote = prod.delivery ? ` (под заказ ${prod.delivery})` : '';
+                    const country = prod.country ? `Страна изготовления: ${prod.country} | ` : '';
+                    const controls = `<div class="qty-control" data-id="${prod.id}">
+          <button class="qty-btn minus${minusDisabled ? ' disabled' : ''}" data-action="minus" aria-label="Уменьшить">−</button>
+          <input class="qty-input" type="number" min="0" max="${prod.available}" value="${qty}" aria-label="Количество"/>
+          <button class="qty-btn plus${plusDisabled ? ' disabled' : ''}" data-action="plus" aria-label="Увеличить">+</button>
+        </div>`;
+                    const costBlock = qty ? `<div class="item-total">Стоимость: ${qty * prod.price} ₽</div>` : '';
+                    const prodEl = document.createElement('article');
+                    prodEl.className = 'product';
+                    prodEl.innerHTML = `<div class="product-header"><span>${prod.brand}</span></div><div class="product-info">${country}Цена: ${prod.price} ₽ | В наличии: ${prod.available}${deliveryNote}</div><div class="controls">${controls}</div>${costBlock}`;
+                    catEl.appendChild(prodEl);
+                });
+                frag.appendChild(catEl);
+            });
+            catalogEl.replaceChildren(frag);
+        }
+
+        catalogEl.addEventListener('click', e => {
+            const btn = e.target.closest('[data-action]');
+            if (!btn) return;
+            const control = btn.parentElement;
+            const id = +control.dataset.id;
+            const prod = productById.get(id);
+            if (!prod) return;
+            let qty = state.get(id) || 0;
+            if (btn.dataset.action === 'plus' && qty < prod.available) {
+                qty++;
+                state.set(id, qty);
+            }
+            if (btn.dataset.action === 'minus' && qty > 0) {
+                qty--;
+                qty ? state.set(id, qty) : state.delete(id);
+            }
+            control.querySelector('.qty-input').value = qty;
+            rerender();
+        });
+
+        catalogEl.addEventListener('input', e => {
+            const inp = e.target.closest('.qty-input');
+            if (!inp) return;
+            const id = +inp.parentElement.dataset.id;
+            const prod = productById.get(id);
+            if (!prod) return;
+            let v = parseInt(inp.value, 10) || 0;
+            v = Math.max(0, Math.min(v, prod.available));
+            inp.value = v;
+            v ? state.set(id, v) : state.delete(id);
+            rerender();
+        });
+
+        function updateFooter() {
+            let subtotal = 0;
+            state.forEach((qty, id) => {
+                const p = productById.get(id);
+                subtotal += qty * (p?.price || 0)
+            });
+            subtotalEl.textContent = subtotal ? `Итого: ${subtotal} ₽` : '\u00A0';
+            orderBtn.disabled = subtotal === 0;
+        }
+
+        function rerender() {
+            renderCatalog();
+            updateFooter();
+        }
+
+        rerender();
+
+        const initData = Telegram.WebApp.initData;
+        orderBtn.addEventListener('click', async () => {
+            const items = Array.from(state, ([id, qty]) => ({item_id: id, quantity: qty}));
+            try {
+                const resp = await fetch('/webapp/order', {
+                    method: 'POST',
+                    headers: {'Content-Type': 'application/json', 'Authorization': `tma ${initData}`},
+                    body: JSON.stringify({offer_id: APP_DATA.offerId, items})
+                });
+                if (!resp.ok) throw new Error(await resp.text());
+                Telegram.WebApp.showAlert('Заказ создан!');
+                Telegram.WebApp.close();
+            } catch (err) {
+                console.error(err);
+                Telegram.WebApp.showAlert('Не удалось создать заказ :(');
+            }
+        });
+    }
+</script>
+</body>
+</html>
